@@ -1,18 +1,19 @@
-P410  NERD-TEXT 410   12.11.26 15:28 UTC
+P410  NERD-TEXT 410   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (10/10)                   
 ========================================
-> HN #10 | codeberg.org                 
-  Bootvine: Systemd Tree Visualizer     
+> HN #10 | hnjobs.mathieularose.com     
+  HN: Tech Hiring Trends 2026           
                                         
-  A Linux boot visualization utility    
-  renders active systemd services as an 
-  evolving organic vine, transforming   
-  cryptic startup diagnostics into an   
-  intuitive, real-time graphical process
-  tree.                                 
+  Analysis of job postings for late 2026
+  shows shifting demand in the tech     
+  sector. The data tracks the rise of   
+  AI-specific roles and the decline of  
+  traditional full-stack engineering    
+  positions.                            
                                         
-  234 pts | 93 comments | codeberg.org  
+  339 pts | 182 comments |              
+  hnjobs.mathieularo                    
 [100] Index  [409] Prev  [999] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

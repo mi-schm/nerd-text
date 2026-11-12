@@ -1,19 +1,18 @@
-P407  NERD-TEXT 407   12.11.26 15:28 UTC
+P407  NERD-TEXT 407   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (7/10)                    
 ========================================
-> HN #7 | blog.janestreet.com           
-  Jane Street: LLM Dev Workflow         
+> HN #7 | tornikeo.com                  
+  Social Media: The $100k Viral Fee     
                                         
-  The quantitative trading firm outlines
-  how engineering teams integrate large 
-  language models into internal         
-  development pipelines without         
-  sacrificing rigorous OCaml correctness
-  standards.                            
+  Analysis of X (formerly Twitter)      
+  reveals that organic viral demos are  
+  often the result of $100,000 marketing
+  spends. The study exposes the hidden  
+  costs behind algorithmic visibility   
+  and engagement.                       
                                         
-  40 pts | 19 comments |                
-  blog.janestreet.co                    
+  432 pts | 202 comments | tornikeo.com 
 [100] Index  [406] Prev  [408] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

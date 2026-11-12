@@ -1,18 +1,19 @@
-P408  NERD-TEXT 408   12.11.26 15:28 UTC
+P408  NERD-TEXT 408   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (8/10)                    
 ========================================
-> HN #8 | bbc.co.uk                     
-  Nvidia: Stock Plunge Amid Exit        
+> HN #8 | consumerrights.wiki           
+  Google: Play Integrity Blocks OS      
                                         
-  Shares tumble sharply following the   
-  sudden resignation of the firm's      
-  founding executive, as controversy and
-  national security allegations ignite  
-  intense scrutiny across global        
-  financial markets.                    
+  The Play Integrity API is now actively
+  blocking devices running alternative  
+  Android distributions. This move      
+  restricts access to essential apps for
+  users on privacy-focused or custom    
+  operating systems.                    
                                         
-  140 pts | 73 comments | bbc.co.uk     
+  426 pts | 184 comments |              
+  consumerrights.wik                    
 [100] Index  [407] Prev  [409] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

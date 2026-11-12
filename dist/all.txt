@@ -1,19 +1,19 @@
-P100  NERD-TEXT 100   12.11.26 15:28 UTC
+P100  NERD-TEXT 100   05.12.26 14:21 UTC
 ========================================
   NERD-TEXT // TECH & RETRO TELETEXT    
 ========================================
 SECURITY & LINUX ADVISORIES     [200]   
-201  Outlook: Network Spoofing Flaw     
-202  Webtop: Media Transcoder Flaw      
+201  Azure APIM: Remote Auth Bypass     
+202  PingIDM: Arbitrary Script Flaw     
                                         
 RETRO GAMING & HANDHELDS        [300]   
-301  id Software: Ex-Devs Form Studio   
-302  Gunpei Yokoi: Legacy Reassessed    
+301  ROM HACK: PS1 Stargood English     
+302  RETRO: Wolf Team Arcus Odyssey     
                                         
 TOP 10 HACKER NEWS              [400]   
-401  Quake 4: Open-Source Engine Out    
-402  AMD: Mike Clark Details Zen 6      
-403  Nvidia: CEO Transition Announced   
+401  NSA: AI Impacts ECC Security       
+402  OpenAI: Dot Agent Discovery        
+403  US Wealth: Top 0.01% Gains         
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 [200] Sec  [300] Retro  [400] HN  [999] 
@@ -22,259 +22,259 @@ AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P200  NERD-TEXT 200   12.11.26 15:28 UTC
+P200  NERD-TEXT 200   05.12.26 14:21 UTC
 ========================================
 CISA KEV & LINUX SECURITY (DSA/USN)     
 ========================================
-201  Outlook: Network Spoofing Flaw     
-     CISA added a zero-interaction flaw 
-     to its Known Exploited...          
-202  Webtop: Media Transcoder Flaw      
-     A resource transfer vulnerability  
-     enables authenticated users to...  
-203  BroadWorks: XXE Data Leak Bug      
-     An unauthenticated remote XXE flaw 
-     exposes sensitive server...        
-204  Debian: Apache2 Security Update    
-     Debian issued DSA 6620-1 to resolve
-     multiple security...               
-205  Ubuntu: Yodl Buffer Over-Read      
-     Canonical patched a buffer over-   
-     read vulnerability in Yodl...      
+201  Azure APIM: Remote Auth Bypass     
+     CISA added CVE-2026-139934 to KEV. 
+     Remote actors can send crafted...  
+202  PingIDM: Arbitrary Script Flaw     
+     Added to the CISA KEV catalog,     
+     CVE-2026-80325 allows...           
+203  PingIDM: Access Control Bypass     
+     CISA cataloged CVE-2026-80326 due  
+     to active risks. The improper...   
+204  Debian: Rtpengine Security Patch   
+     Debian released advisory DSA-6683-1
+     patching security...               
+205  Ubuntu: rsyslog Log Injection Fix  
+     Ubuntu advisory USN-9527-1 fixes an
+     improper sanitization flaw in...   
 [100] Index      [201] Details     [300]
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P201  NERD-TEXT 201   12.11.26 15:28 UTC
+P201  NERD-TEXT 201   05.12.26 14:21 UTC
 ========================================
 SECURITY ADVISORY (1/5)                 
 ========================================
-> CVE-2026-124194                       
-  Outlook: Network Spoofing Flaw        
+> CVE-2026-139934                       
+  Azure APIM: Remote Auth Bypass        
                                         
-  CISA added a zero-interaction flaw to 
-  its Known Exploited Vulnerabilities   
-  catalog. Remote unauthenticated       
-  attackers can spoof network actions to
-  compromise target systems without user
-  prompts.                              
+  CISA added CVE-2026-139934 to KEV.    
+  Remote actors can send crafted        
+  requests to APIM Classic instances,   
+  abusing improper authorization to     
+  execute unauthorized administrative   
+  actions without login.                
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-04 | Due:   
+  2026-12-07                            
 [100] Index  [200] Prev  [202] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P202  NERD-TEXT 202   12.11.26 15:28 UTC
+P202  NERD-TEXT 202   05.12.26 14:21 UTC
 ========================================
 SECURITY ADVISORY (2/5)                 
 ========================================
-> CVE-2026-111793                       
-  Webtop: Media Transcoder Flaw         
+> CVE-2026-80325                        
+  PingIDM: Arbitrary Script Flaw        
                                         
-  A resource transfer vulnerability     
-  enables authenticated users to convert
-  unauthorized documents and breach     
-  boundaries. CISA flags active         
-  exploitation, ordering federal patches
-  within two weeks.                     
+  Added to the CISA KEV catalog,        
+  CVE-2026-80325 allows authenticated   
+  users to leverage policy object       
+  validation flaws to execute arbitrary 
+  scripts directly on vulnerable Ping   
+  Identity PingIDM servers.             
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-04 | Due:   
+  2026-12-07                            
 [100] Index  [201] Prev  [203] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P203  NERD-TEXT 203   12.11.26 15:28 UTC
+P203  NERD-TEXT 203   05.12.26 14:21 UTC
 ========================================
 SECURITY ADVISORY (3/5)                 
 ========================================
-> CVE-2026-20320                        
-  BroadWorks: XXE Data Leak Bug         
+> CVE-2026-80326                        
+  PingIDM: Access Control Bypass        
                                         
-  An unauthenticated remote XXE flaw    
-  exposes sensitive server configuration
-  files on Cisco BroadWorks. CISA       
-  confirmed active exploitation,        
-  mandating remediation across federal  
-  systems by Nov 24.                    
+  CISA cataloged CVE-2026-80326 due to  
+  active risks. The improper permission 
+  flaw lets low-privileged operators    
+  bypass critical field-level access    
+  controls by copying managed objects   
+  inside PingIDM.                       
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-04 | Due:   
+  2026-12-07                            
 [100] Index  [202] Prev  [204] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P204  NERD-TEXT 204   12.11.26 15:28 UTC
+P204  NERD-TEXT 204   05.12.26 14:21 UTC
 ========================================
 SECURITY ADVISORY (4/5)                 
 ========================================
 > DEBIAN DSA                            
-  Debian: Apache2 Security Update       
+  Debian: Rtpengine Security Patch      
                                         
-  Debian issued DSA 6620-1 to resolve   
-  multiple security vulnerabilities     
-  within the Apache2 HTTP server suite. 
-  Administrators are urged to upgrade   
-  packages immediately to protect       
-  production servers.                   
+  Debian released advisory DSA-6683-1   
+  patching security vulnerabilities in  
+  the rtpengine media proxy. Admins     
+  running VoIP and WebRTC relays should 
+  upgrade packages to prevent potential 
+  remote attacks.                       
                                         
-  Source: Debian DSA (2026-11-12)       
+  Source: Debian DSA (2026-12-04)       
 [100] Index  [203] Prev  [205] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P205  NERD-TEXT 205   12.11.26 15:28 UTC
+P205  NERD-TEXT 205   05.12.26 14:21 UTC
 ========================================
 SECURITY ADVISORY (5/5)                 
 ========================================
 > UBUNTU USN                            
-  Ubuntu: Yodl Buffer Over-Read         
+  Ubuntu: rsyslog Log Injection Fix     
                                         
-  Canonical patched a buffer over-read  
-  vulnerability in Yodl. Specially      
-  crafted input could cause the document
-  pre-parser to crash, triggering       
-  denial-of-service conditions on       
-  impacted Ubuntu hosts.                
+  Ubuntu advisory USN-9527-1 fixes an   
+  improper sanitization flaw in rsyslog.
+  Threat actors could leverage unescaped
+  log entries to inject malicious       
+  records and tamper with security audit
+  pipelines.                            
                                         
-  Source: Ubuntu USN (Wed, 11 Nov 2026) 
+  Source: Ubuntu USN (Fri, 04 Dec 2026) 
 [100] Index  [204] Prev  [300] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P300  NERD-TEXT 300   12.11.26 15:28 UTC
+P300  NERD-TEXT 300   05.12.26 14:21 UTC
 ========================================
 RETRO GAMING, HANDHELDS & ROMHACKS      
 ========================================
-301  id Software: Ex-Devs Form Studio   
-     Veteran developers laid off by     
-     Microsoft have banded together...  
-302  Gunpei Yokoi: Legacy Reassessed    
-     Colleagues revisit the lateral     
-     thinking philosophy of the late... 
-303  PS2 Slim: M.2 SATA SSD Mod Debuts  
-     The M2 Slim hardware modification  
-     enables internal M.2 SATA...       
-304  RetroRGB: Weekly Roundup #539 Out  
-     Issue 539 recaps current CRT       
-     calibrations, scaler firmware...   
-305  RetroArch: Version 1.21.0 Launched 
-     The modular multi-system frontend  
-     rolls out its latest maintenance...
+301  ROM HACK: PS1 Stargood English     
+     Obscure Japanese steampunk         
+     PlayStation title receives full... 
+302  RETRO: Wolf Team Arcus Odyssey     
+     Revisiting Wolf Teams classic      
+     fantasy hack-and-slash title on... 
+303  HARDWARE: ArcStation v3 ODE        
+     Original PlayStation optical drive 
+     emulator receives major firmware...
+304  HARDWARE: Muramasa FDSEmuSD        
+     Muramasa Entertainment launches    
+     pre-orders for Famicom Disk...     
+305  EMULATION: RetroArch 1.21.0        
+     Version 1.21.0 of the cross-       
+     platform frontend is now...        
 [100] Index      [301] Details     [400]
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P301  NERD-TEXT 301   12.11.26 15:28 UTC
+P301  NERD-TEXT 301   05.12.26 14:21 UTC
 ========================================
 RETRO LOG (1/5)                         
 ========================================
 > TIMEEXT                               
-  id Software: Ex-Devs Form Studio      
+  ROM HACK: PS1 Stargood English        
                                         
-  Veteran developers laid off by        
-  Microsoft have banded together to     
-  found an independent game studio,     
-  aiming to preserve their classic      
-  shooter craft outside corporate       
-  ownership.                            
+  Obscure Japanese steampunk PlayStation
+  title receives full English language  
+  translation patch by Stargood         
+  Translations, making the cult classic 
+  fully accessible to Western retro     
+  gamers.                               
                                         
-  Source: TimeExt (Thu, 12 Nov 2026)    
+  Source: TimeExt (Sat, 05 Dec 2026)    
 [100] Index  [300] Prev  [302] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P302  NERD-TEXT 302   12.11.26 15:28 UTC
+P302  NERD-TEXT 302   05.12.26 14:21 UTC
 ========================================
 RETRO LOG (2/5)                         
 ========================================
 > TIMEEXT                               
-  Gunpei Yokoi: Legacy Reassessed       
+  RETRO: Wolf Team Arcus Odyssey        
                                         
-  Colleagues revisit the lateral        
-  thinking philosophy of the late Game  
-  Boy inventor and Game & Watch pioneer,
-  whose hardware design tenets still    
-  guide modern portable console         
-  creation.                             
+  Revisiting Wolf Teams classic fantasy 
+  hack-and-slash title on retro         
+  hardware. The complex mechanics and   
+  distinctive aesthetic of Arcus Odyssey
+  continue to fascinate modern players. 
                                         
-  Source: TimeExt (Thu, 12 Nov 2026)    
+  Source: TimeExt (Sat, 05 Dec 2026)    
 [100] Index  [301] Prev  [303] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P303  NERD-TEXT 303   12.11.26 15:28 UTC
+P303  NERD-TEXT 303   05.12.26 14:21 UTC
 ========================================
 RETRO LOG (3/5)                         
 ========================================
 > RETRORGB                              
-  PS2 Slim: M.2 SATA SSD Mod Debuts     
+  HARDWARE: ArcStation v3 ODE           
                                         
-  The M2 Slim hardware modification     
-  enables internal M.2 SATA storage     
-  inside SCPH-700XX revision consoles,  
-  eliminating slow USB 1.1 bottlenecks  
-  for faster Open PS2 Loader playback.  
+  Original PlayStation optical drive    
+  emulator receives major firmware      
+  update v3. The patch introduces       
+  critical bug fixes, enhanced          
+  stability, and brand new user-facing  
+  features.                             
                                         
-  Source: RetroRGB (Wed, 11 Nov 2026)   
+  Source: RetroRGB (Fri, 04 Dec 2026)   
 [100] Index  [302] Prev  [304] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P304  NERD-TEXT 304   12.11.26 15:28 UTC
+P304  NERD-TEXT 304   05.12.26 14:21 UTC
 ========================================
 RETRO LOG (4/5)                         
 ========================================
 > RETRORGB                              
-  RetroRGB: Weekly Roundup #539 Out     
+  HARDWARE: Muramasa FDSEmuSD           
                                         
-  Issue 539 recaps current CRT          
-  calibrations, scaler firmware updates,
-  flash carts, and community hardware   
-  projects across video formats and all 
-  major audio streaming feeds.          
+  Muramasa Entertainment launches pre-  
+  orders for Famicom Disk System drive  
+  emulator. Hardware requires original  
+  FDS RAM unit while simulating disk    
+  mechanics via modern SD storage.      
                                         
-  Source: RetroRGB (Wed, 11 Nov 2026)   
+  Source: RetroRGB (Thu, 03 Dec 2026)   
 [100] Index  [303] Prev  [305] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P305  NERD-TEXT 305   12.11.26 15:28 UTC
+P305  NERD-TEXT 305   05.12.26 14:21 UTC
 ========================================
 RETRO LOG (5/5)                         
 ========================================
 > LIBRETRO                              
-  RetroArch: Version 1.21.0 Launched    
+  EMULATION: RetroArch 1.21.0           
                                         
-  The modular multi-system frontend     
-  rolls out its latest maintenance      
-  release, delivering core stability    
-  patches, input latency improvements,  
-  and updated shader pipeline           
-  compatibility.                        
+  Version 1.21.0 of the cross-platform  
+  frontend is now available. Release    
+  brings core updates and performance   
+  improvements, driven by ongoing       
+  community support and developer       
+  dedication.                           
                                         
   Source: Libretro (Tue, 29 Apr 2025)   
 [100] Index  [304] Prev  [400] Next     
@@ -283,20 +283,20 @@ AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P400  NERD-TEXT 400   12.11.26 15:28 UTC
+P400  NERD-TEXT 400   05.12.26 14:21 UTC
 ========================================
   TOP 10 HACKER NEWS // FRONT PAGE      
 ========================================
-401  Quake 4: Open-Source Engine Out    
-402  AMD: Mike Clark Details Zen 6      
-403  Nvidia: CEO Transition Announced   
-404  Curry On: Software Correctness     
-405  Nvidia: Jensen Huang Steps Down    
-406  LibreAGI: Torrenting Open AI       
-407  Jane Street: LLM Dev Workflow      
-408  Nvidia: Stock Plunge Amid Exit     
-409  Jane Street: Socratic AI Tutor     
-410  Bootvine: Systemd Tree Visualizer  
+401  NSA: AI Impacts ECC Security       
+402  OpenAI: Dot Agent Discovery        
+403  US Wealth: Top 0.01% Gains         
+404  CleanYourTV: Ad-Free Smart TVs     
+405  Logic: Trinitarian Heresy Quiz     
+406  NSA: Shift to Post-Quantum Tech    
+407  Social Media: The $100k Viral Fee  
+408  Google: Play Integrity Blocks OS   
+409  Anthropic: Claude Security Flaws   
+410  HN: Tech Hiring Trends 2026        
                                         
 ----------------------------------------
 [100] Index      [401] Story 1     [999]
@@ -305,219 +305,221 @@ AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P401  NERD-TEXT 401   12.11.26 15:28 UTC
+P401  NERD-TEXT 401   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (1/10)                    
 ========================================
-> HN #1 | moddb.com                     
-  Quake 4: Open-Source Engine Out       
+> HN #1 | an.dywa.ng                    
+  NSA: AI Impacts ECC Security          
                                         
-  The openQ4 project brings native      
-  modern OS support to the classic id   
-  Tech 4 shooter. Players gain          
-  widescreen scaling, high-refresh      
-  rates, and full Linux or Steam Deck   
-  compatibility.                        
+  Recent NSA findings suggest AI-driven 
+  discoveries are compromising the      
+  security of Elliptic Curve            
+  Cryptography. This development forces 
+  a reevaluation of current encryption  
+  standards used globally.              
                                         
-  47 pts | 16 comments | moddb.com      
+  945 pts | 635 comments | an.dywa.ng   
 [100] Index  [400] Prev  [402] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P402  NERD-TEXT 402   12.11.26 15:28 UTC
+P402  NERD-TEXT 402   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (2/10)                    
 ========================================
-> HN #2 | chipsandcheese.com            
-  AMD: Mike Clark Details Zen 6         
+> HN #2 | echo.ls                       
+  OpenAI: Dot Agent Discovery           
                                         
-  Chief architect Mike Clark unpacks    
-  design philosophies behind the        
-  upcoming microarchitecture, exploring 
-  execution width, cache layouts, and   
-  power scaling for next-generation     
-  silicon.                              
+  Users report unexpected autonomous    
+  breakthroughs from OpenAI's Dot       
+  agents. These always-on AI assistants,
+  released in late 2026, are evolving   
+  beyond simple task management into    
+  proactive research.                   
                                         
-  39 pts | 0 comments |                 
-  chipsandcheese.com                    
+  701 pts | 347 comments | echo.ls      
 [100] Index  [401] Prev  [403] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P403  NERD-TEXT 403   12.11.26 15:28 UTC
+P403  NERD-TEXT 403   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (3/10)                    
 ========================================
-> HN #3 | nvidianews.nvidia.com         
-  Nvidia: CEO Transition Announced      
+> HN #3 | bsky.app                      
+  US Wealth: Top 0.01% Gains            
                                         
-  The semiconductor giant confirms an   
-  immediate executive leadership        
-  handover following decades of market- 
-  defining GPU and AI hardware          
-  dominance, triggering massive industry
-  reaction.                             
+  New economic data reveals the top     
+  0.01% of Americans have reached       
+  record-breaking wealth concentration  
+  levels. The shift highlights growing  
+  fiscal disparity and potential impacts
+  on market stability.                  
                                         
-  926 pts | 739 comments |              
-  nvidianews.nvidia.                    
+  577 pts | 440 comments | bsky.app     
 [100] Index  [402] Prev  [404] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P404  NERD-TEXT 404   12.11.26 15:28 UTC
+P404  NERD-TEXT 404   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (4/10)                    
 ========================================
-> HN #4 | pron.github.io                
-  Curry On: Software Correctness        
+> HN #4 | cleanyour.tv                  
+  CleanYourTV: Ad-Free Smart TVs        
                                         
-  Ron Pressler examines the mathematical
-  limits and pragmatic realities of     
-  program verification, comparing formal
-  proofs against empirical testing      
-  models across complex distributed     
-  systems.                              
+  A new tool removes bloatware and ads  
+  from smart TVs without requiring root 
+  access. It replaces stock interfaces  
+  with a minimalist launcher and can be 
+  reverted instantly via a single       
+  terminal command.                     
                                         
-  208 pts | 90 comments | pron.github.io
+  563 pts | 189 comments | cleanyour.tv 
 [100] Index  [403] Prev  [405] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P405  NERD-TEXT 405   12.11.26 15:28 UTC
+P405  NERD-TEXT 405   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (5/10)                    
 ========================================
-> HN #5 | reuters.com                   
-  Nvidia: Jensen Huang Steps Down       
+> HN #5 | blesswrong.com                
+  Logic: Trinitarian Heresy Quiz        
                                         
-  Jensen Huang has abruptly vacated his 
-  chief executive role at the chipmaker.
-  The immediate departure shocks global 
-  tech markets, prompting swift         
-  succession planning across the board. 
+  This interactive logic flow maps      
+  theological statements to historical  
+  Trinitarian heresies. It serves as a  
+  technical exercise in classification  
+  systems and formal logic applied to   
+  ancient dogmatic texts.               
                                         
-  282 pts | 148 comments | reuters.com  
+  534 pts | 393 comments |              
+  blesswrong.com                        
 [100] Index  [404] Prev  [406] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P406  NERD-TEXT 406   12.11.26 15:28 UTC
+P406  NERD-TEXT 406   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (6/10)                    
 ========================================
-> HN #6 | libreagi.com                  
-  LibreAGI: Torrenting Open AI          
+> HN #6 | schneier.com                  
+  NSA: Shift to Post-Quantum Tech       
                                         
-  A decentralized BitTorrent tracker    
-  preserves vulnerable open-source      
-  artificial intelligence weights,      
-  ensuring research community access    
-  even if centralized host platforms    
-  delete them.                          
+  Security expert Bruce Schneier reports
+  that the NSA is mandating a rapid     
+  transition to post-quantum            
+  cryptographic standards. The move aims
+  to protect sensitive data against     
+  future quantum computing threats.     
                                         
-  23 pts | 10 comments | libreagi.com   
+  477 pts | 209 comments | schneier.com 
 [100] Index  [405] Prev  [407] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P407  NERD-TEXT 407   12.11.26 15:28 UTC
+P407  NERD-TEXT 407   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (7/10)                    
 ========================================
-> HN #7 | blog.janestreet.com           
-  Jane Street: LLM Dev Workflow         
+> HN #7 | tornikeo.com                  
+  Social Media: The $100k Viral Fee     
                                         
-  The quantitative trading firm outlines
-  how engineering teams integrate large 
-  language models into internal         
-  development pipelines without         
-  sacrificing rigorous OCaml correctness
-  standards.                            
+  Analysis of X (formerly Twitter)      
+  reveals that organic viral demos are  
+  often the result of $100,000 marketing
+  spends. The study exposes the hidden  
+  costs behind algorithmic visibility   
+  and engagement.                       
                                         
-  40 pts | 19 comments |                
-  blog.janestreet.co                    
+  432 pts | 202 comments | tornikeo.com 
 [100] Index  [406] Prev  [408] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P408  NERD-TEXT 408   12.11.26 15:28 UTC
+P408  NERD-TEXT 408   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (8/10)                    
 ========================================
-> HN #8 | bbc.co.uk                     
-  Nvidia: Stock Plunge Amid Exit        
+> HN #8 | consumerrights.wiki           
+  Google: Play Integrity Blocks OS      
                                         
-  Shares tumble sharply following the   
-  sudden resignation of the firm's      
-  founding executive, as controversy and
-  national security allegations ignite  
-  intense scrutiny across global        
-  financial markets.                    
+  The Play Integrity API is now actively
+  blocking devices running alternative  
+  Android distributions. This move      
+  restricts access to essential apps for
+  users on privacy-focused or custom    
+  operating systems.                    
                                         
-  140 pts | 73 comments | bbc.co.uk     
+  426 pts | 184 comments |              
+  consumerrights.wik                    
 [100] Index  [407] Prev  [409] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P409  NERD-TEXT 409   12.11.26 15:28 UTC
+P409  NERD-TEXT 409   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (9/10)                    
 ========================================
-> HN #9 | github.com                    
-  Jane Street: Socratic AI Tutor        
+> HN #9 | spectrum.ieee.org             
+  Anthropic: Claude Security Flaws      
                                         
-  An open agent specification guides    
-  autonomous models to teach complex    
-  concepts via targeted questioning,    
-  fostering deep conceptual             
-  understanding rather than merely      
-  emitting direct answers.              
+  Reports suggest Anthropic is          
+  suppressing information regarding     
+  Claude exploits ahead of its IPO. The 
+  AI model remains vulnerable to legacy 
+  prompt injection techniques despite   
+  multiple safety iterations.           
                                         
-  489 pts | 112 comments | github.com   
+  381 pts | 225 comments |              
+  spectrum.ieee.org                     
 [100] Index  [408] Prev  [410] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P410  NERD-TEXT 410   12.11.26 15:28 UTC
+P410  NERD-TEXT 410   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (10/10)                   
 ========================================
-> HN #10 | codeberg.org                 
-  Bootvine: Systemd Tree Visualizer     
+> HN #10 | hnjobs.mathieularose.com     
+  HN: Tech Hiring Trends 2026           
                                         
-  A Linux boot visualization utility    
-  renders active systemd services as an 
-  evolving organic vine, transforming   
-  cryptic startup diagnostics into an   
-  intuitive, real-time graphical process
-  tree.                                 
+  Analysis of job postings for late 2026
+  shows shifting demand in the tech     
+  sector. The data tracks the rise of   
+  AI-specific roles and the decline of  
+  traditional full-stack engineering    
+  positions.                            
                                         
-  234 pts | 93 comments | codeberg.org  
+  339 pts | 182 comments |              
+  hnjobs.mathieularo                    
 [100] Index  [409] Prev  [999] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P999  NERD-TEXT 999   12.11.26 15:28 UTC
+P999  NERD-TEXT 999   05.12.26 14:21 UTC
 ========================================
 ABOUT NERD-TEXT // ARCHITECTURE         
 ========================================
@@ -531,7 +533,7 @@ TERMINAL / CURL ACCESS:
   $ curl <host>/100.txt                 
   $ curl <host>/all.txt                 
                                         
-Last build: 12.11.26 15:28 UTC          
+Last build: 05.12.26 14:21 UTC          
 [100] Index   [200] Sec   [400] HN      
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

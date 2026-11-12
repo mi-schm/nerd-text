@@ -1,18 +1,18 @@
-P406  NERD-TEXT 406   12.11.26 15:28 UTC
+P406  NERD-TEXT 406   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (6/10)                    
 ========================================
-> HN #6 | libreagi.com                  
-  LibreAGI: Torrenting Open AI          
+> HN #6 | schneier.com                  
+  NSA: Shift to Post-Quantum Tech       
                                         
-  A decentralized BitTorrent tracker    
-  preserves vulnerable open-source      
-  artificial intelligence weights,      
-  ensuring research community access    
-  even if centralized host platforms    
-  delete them.                          
+  Security expert Bruce Schneier reports
+  that the NSA is mandating a rapid     
+  transition to post-quantum            
+  cryptographic standards. The move aims
+  to protect sensitive data against     
+  future quantum computing threats.     
                                         
-  23 pts | 10 comments | libreagi.com   
+  477 pts | 209 comments | schneier.com 
 [100] Index  [405] Prev  [407] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

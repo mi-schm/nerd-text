@@ -1,18 +1,18 @@
-P205  NERD-TEXT 205   12.11.26 15:28 UTC
+P205  NERD-TEXT 205   05.12.26 14:21 UTC
 ========================================
 SECURITY ADVISORY (5/5)                 
 ========================================
 > UBUNTU USN                            
-  Ubuntu: Yodl Buffer Over-Read         
+  Ubuntu: rsyslog Log Injection Fix     
                                         
-  Canonical patched a buffer over-read  
-  vulnerability in Yodl. Specially      
-  crafted input could cause the document
-  pre-parser to crash, triggering       
-  denial-of-service conditions on       
-  impacted Ubuntu hosts.                
+  Ubuntu advisory USN-9527-1 fixes an   
+  improper sanitization flaw in rsyslog.
+  Threat actors could leverage unescaped
+  log entries to inject malicious       
+  records and tamper with security audit
+  pipelines.                            
                                         
-  Source: Ubuntu USN (Wed, 11 Nov 2026) 
+  Source: Ubuntu USN (Fri, 04 Dec 2026) 
 [100] Index  [204] Prev  [300] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

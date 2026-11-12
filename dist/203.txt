@@ -1,19 +1,19 @@
-P203  NERD-TEXT 203   12.11.26 15:28 UTC
+P203  NERD-TEXT 203   05.12.26 14:21 UTC
 ========================================
 SECURITY ADVISORY (3/5)                 
 ========================================
-> CVE-2026-20320                        
-  BroadWorks: XXE Data Leak Bug         
+> CVE-2026-80326                        
+  PingIDM: Access Control Bypass        
                                         
-  An unauthenticated remote XXE flaw    
-  exposes sensitive server configuration
-  files on Cisco BroadWorks. CISA       
-  confirmed active exploitation,        
-  mandating remediation across federal  
-  systems by Nov 24.                    
+  CISA cataloged CVE-2026-80326 due to  
+  active risks. The improper permission 
+  flaw lets low-privileged operators    
+  bypass critical field-level access    
+  controls by copying managed objects   
+  inside PingIDM.                       
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-04 | Due:   
+  2026-12-07                            
 [100] Index  [202] Prev  [204] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

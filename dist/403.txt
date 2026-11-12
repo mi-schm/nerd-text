@@ -1,19 +1,18 @@
-P403  NERD-TEXT 403   12.11.26 15:28 UTC
+P403  NERD-TEXT 403   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (3/10)                    
 ========================================
-> HN #3 | nvidianews.nvidia.com         
-  Nvidia: CEO Transition Announced      
+> HN #3 | bsky.app                      
+  US Wealth: Top 0.01% Gains            
                                         
-  The semiconductor giant confirms an   
-  immediate executive leadership        
-  handover following decades of market- 
-  defining GPU and AI hardware          
-  dominance, triggering massive industry
-  reaction.                             
+  New economic data reveals the top     
+  0.01% of Americans have reached       
+  record-breaking wealth concentration  
+  levels. The shift highlights growing  
+  fiscal disparity and potential impacts
+  on market stability.                  
                                         
-  926 pts | 739 comments |              
-  nvidianews.nvidia.                    
+  577 pts | 440 comments | bsky.app     
 [100] Index  [402] Prev  [404] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

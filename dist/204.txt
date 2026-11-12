@@ -1,18 +1,18 @@
-P204  NERD-TEXT 204   12.11.26 15:28 UTC
+P204  NERD-TEXT 204   05.12.26 14:21 UTC
 ========================================
 SECURITY ADVISORY (4/5)                 
 ========================================
 > DEBIAN DSA                            
-  Debian: Apache2 Security Update       
+  Debian: Rtpengine Security Patch      
                                         
-  Debian issued DSA 6620-1 to resolve   
-  multiple security vulnerabilities     
-  within the Apache2 HTTP server suite. 
-  Administrators are urged to upgrade   
-  packages immediately to protect       
-  production servers.                   
+  Debian released advisory DSA-6683-1   
+  patching security vulnerabilities in  
+  the rtpengine media proxy. Admins     
+  running VoIP and WebRTC relays should 
+  upgrade packages to prevent potential 
+  remote attacks.                       
                                         
-  Source: Debian DSA (2026-11-12)       
+  Source: Debian DSA (2026-12-04)       
 [100] Index  [203] Prev  [205] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

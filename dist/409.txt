@@ -1,18 +1,19 @@
-P409  NERD-TEXT 409   12.11.26 15:28 UTC
+P409  NERD-TEXT 409   05.12.26 14:21 UTC
 ========================================
   HACKER NEWS (9/10)                    
 ========================================
-> HN #9 | github.com                    
-  Jane Street: Socratic AI Tutor        
+> HN #9 | spectrum.ieee.org             
+  Anthropic: Claude Security Flaws      
                                         
-  An open agent specification guides    
-  autonomous models to teach complex    
-  concepts via targeted questioning,    
-  fostering deep conceptual             
-  understanding rather than merely      
-  emitting direct answers.              
+  Reports suggest Anthropic is          
+  suppressing information regarding     
+  Claude exploits ahead of its IPO. The 
+  AI model remains vulnerable to legacy 
+  prompt injection techniques despite   
+  multiple safety iterations.           
                                         
-  489 pts | 112 comments | github.com   
+  381 pts | 225 comments |              
+  spectrum.ieee.org                     
 [100] Index  [408] Prev  [410] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

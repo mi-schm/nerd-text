@@ -1,19 +1,19 @@
-P202  NERD-TEXT 202   12.11.26 15:28 UTC
+P202  NERD-TEXT 202   05.12.26 14:21 UTC
 ========================================
 SECURITY ADVISORY (2/5)                 
 ========================================
-> CVE-2026-111793                       
-  Webtop: Media Transcoder Flaw         
+> CVE-2026-80325                        
+  PingIDM: Arbitrary Script Flaw        
                                         
-  A resource transfer vulnerability     
-  enables authenticated users to convert
-  unauthorized documents and breach     
-  boundaries. CISA flags active         
-  exploitation, ordering federal patches
-  within two weeks.                     
+  Added to the CISA KEV catalog,        
+  CVE-2026-80325 allows authenticated   
+  users to leverage policy object       
+  validation flaws to execute arbitrary 
+  scripts directly on vulnerable Ping   
+  Identity PingIDM servers.             
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-04 | Due:   
+  2026-12-07                            
 [100] Index  [201] Prev  [203] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
