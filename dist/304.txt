@@ -1,17 +1,18 @@
-P304  NERD-TEXT 304   12.11.26 15:28 UTC
+P304  NERD-TEXT 304   26.12.26 11:40 UTC
 ========================================
 RETRO LOG (4/5)                         
 ========================================
 > RETRORGB                              
-  RetroRGB: Weekly Roundup #539 Out     
+  zsKnight: Super ZSNES v0.4 Out        
                                         
-  Issue 539 recaps current CRT          
-  calibrations, scaler firmware updates,
-  flash carts, and community hardware   
-  projects across video formats and all 
-  major audio streaming feeds.          
+  The newly updated 16-bit emulator     
+  introduces high-refresh 120Hz motion  
+  pacing, refined audio filtering       
+  algorithms, and enhanced visual       
+  shaders to optimize latency on modern 
+  PC gaming displays.                   
                                         
-  Source: RetroRGB (Wed, 11 Nov 2026)   
+  Source: RetroRGB (Thu, 24 Dec 2026)   
 [100] Index  [303] Prev  [305] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

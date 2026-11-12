@@ -1,18 +1,18 @@
-P204  NERD-TEXT 204   12.11.26 15:28 UTC
+P204  NERD-TEXT 204   26.12.26 11:40 UTC
 ========================================
 SECURITY ADVISORY (4/5)                 
 ========================================
 > DEBIAN DSA                            
-  Debian: Apache2 Security Update       
+  Debian: HAProxy Security Patch        
                                         
-  Debian issued DSA 6620-1 to resolve   
-  multiple security vulnerabilities     
-  within the Apache2 HTTP server suite. 
-  Administrators are urged to upgrade   
-  packages immediately to protect       
-  production servers.                   
+  Debian issued advisory DSA-6732-1 for 
+  HAProxy to resolve critical security  
+  defects that could compromise proxy   
+  traffic or stability. Users must      
+  upgrade package installations to      
+  restore full safety.                  
                                         
-  Source: Debian DSA (2026-11-12)       
+  Source: Debian DSA (2026-12-24)       
 [100] Index  [203] Prev  [205] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

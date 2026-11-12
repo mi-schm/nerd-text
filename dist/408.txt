@@ -1,18 +1,19 @@
-P408  NERD-TEXT 408   12.11.26 15:28 UTC
+P408  NERD-TEXT 408   26.12.26 11:40 UTC
 ========================================
   HACKER NEWS (8/10)                    
 ========================================
-> HN #8 | bbc.co.uk                     
-  Nvidia: Stock Plunge Amid Exit        
+> HN #8 | docs.inference.coop           
+  Inference Coop: Ethical AI            
                                         
-  Shares tumble sharply following the   
-  sudden resignation of the firm's      
-  founding executive, as controversy and
-  national security allegations ignite  
-  intense scrutiny across global        
-  financial markets.                    
+  The Inference Cooperative launches as 
+  a member-governed initiative offering 
+  ethical AI inference. Members pay     
+  sliding-scale dues to access shared,  
+  democratically controlled API         
+  infrastructure.                       
                                         
-  140 pts | 73 comments | bbc.co.uk     
+  381 pts | 129 comments |              
+  docs.inference.coo                    
 [100] Index  [407] Prev  [409] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

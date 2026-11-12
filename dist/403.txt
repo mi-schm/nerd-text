@@ -1,19 +1,18 @@
-P403  NERD-TEXT 403   12.11.26 15:28 UTC
+P403  NERD-TEXT 403   26.12.26 11:40 UTC
 ========================================
   HACKER NEWS (3/10)                    
 ========================================
-> HN #3 | nvidianews.nvidia.com         
-  Nvidia: CEO Transition Announced      
+> HN #3 | grugbrain.dev                 
+  Grug Brain: Dev Wisdom Revisited      
                                         
-  The semiconductor giant confirms an   
-  immediate executive leadership        
-  handover following decades of market- 
-  defining GPU and AI hardware          
-  dominance, triggering massive industry
-  reaction.                             
+  The classic satirical essay on        
+  software engineering simplicity makes 
+  a resurgence. Grug brain developer    
+  shares hard-earned wisdom on avoiding 
+  over-engineering and reducing system  
+  complexity.                           
                                         
-  926 pts | 739 comments |              
-  nvidianews.nvidia.                    
+  674 pts | 209 comments | grugbrain.dev
 [100] Index  [402] Prev  [404] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

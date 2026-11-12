@@ -1,17 +1,18 @@
-P303  NERD-TEXT 303   12.11.26 15:28 UTC
+P303  NERD-TEXT 303   26.12.26 11:40 UTC
 ========================================
 RETRO LOG (3/5)                         
 ========================================
 > RETRORGB                              
-  PS2 Slim: M.2 SATA SSD Mod Debuts     
+  OSSC: Manfredi90 Custom Build         
                                         
-  The M2 Slim hardware modification     
-  enables internal M.2 SATA storage     
-  inside SCPH-700XX revision consoles,  
-  eliminating slow USB 1.1 bottlenecks  
-  for faster Open PS2 Loader playback.  
+  An updated community firmware adds    
+  native decoding for composite and     
+  S-Video signals on original Open      
+  Source Scan Converter hardware,       
+  bypassing the need for dedicated      
+  external expansion cards.             
                                         
-  Source: RetroRGB (Wed, 11 Nov 2026)   
+  Source: RetroRGB (Thu, 24 Dec 2026)   
 [100] Index  [302] Prev  [304] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

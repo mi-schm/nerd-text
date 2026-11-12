@@ -1,18 +1,18 @@
-P409  NERD-TEXT 409   12.11.26 15:28 UTC
+P409  NERD-TEXT 409   26.12.26 11:40 UTC
 ========================================
   HACKER NEWS (9/10)                    
 ========================================
-> HN #9 | github.com                    
-  Jane Street: Socratic AI Tutor        
+> HN #9 | yle.fi                        
+  Finland: Missile Shot Down            
                                         
-  An open agent specification guides    
-  autonomous models to teach complex    
-  concepts via targeted questioning,    
-  fostering deep conceptual             
-  understanding rather than merely      
-  emitting direct answers.              
+  Finnish leadership confirms that an   
+  aerial object recently intercepted and
+  shot down within national airspace was
+  highly likely a Russian cruise        
+  missile, triggering high security     
+  alerts.                               
                                         
-  489 pts | 112 comments | github.com   
+  356 pts | 550 comments | yle.fi       
 [100] Index  [408] Prev  [410] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

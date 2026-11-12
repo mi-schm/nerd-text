@@ -1,17 +1,17 @@
-P400  NERD-TEXT 400   12.11.26 15:28 UTC
+P400  NERD-TEXT 400   26.12.26 11:40 UTC
 ========================================
   TOP 10 HACKER NEWS // FRONT PAGE      
 ========================================
-401  Quake 4: Open-Source Engine Out    
-402  AMD: Mike Clark Details Zen 6      
-403  Nvidia: CEO Transition Announced   
-404  Curry On: Software Correctness     
-405  Nvidia: Jensen Huang Steps Down    
-406  LibreAGI: Torrenting Open AI       
-407  Jane Street: LLM Dev Workflow      
-408  Nvidia: Stock Plunge Amid Exit     
-409  Jane Street: Socratic AI Tutor     
-410  Bootvine: Systemd Tree Visualizer  
+401  Freenet: Decentralized Web 1.0     
+402  Claude Opus: Disagrees with User   
+403  Grug Brain: Dev Wisdom Revisited   
+404  NixOS: Backdoor Discovered         
+405  Gaming: Holiday Season Review      
+406  Ask HN: Hacker Fiction Books       
+407  Anthropic: Opus Logic Confirmed    
+408  Inference Coop: Ethical AI         
+409  Finland: Missile Shot Down         
+410  Ask HN: Anthropic Privacy Policy   
                                         
 ----------------------------------------
 [100] Index      [401] Story 1     [999]

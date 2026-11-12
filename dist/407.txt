@@ -1,19 +1,17 @@
-P407  NERD-TEXT 407   12.11.26 15:28 UTC
+P407  NERD-TEXT 407   26.12.26 11:40 UTC
 ========================================
   HACKER NEWS (7/10)                    
 ========================================
-> HN #7 | blog.janestreet.com           
-  Jane Street: LLM Dev Workflow         
+> HN #7 | twitter.com                   
+  Anthropic: Opus Logic Confirmed       
                                         
-  The quantitative trading firm outlines
-  how engineering teams integrate large 
-  language models into internal         
-  development pipelines without         
-  sacrificing rigorous OCaml correctness
-  standards.                            
+  An internal staff confirmation sheds  
+  light on recent quirky model outputs  
+  where Claude Opus seemingly argued    
+  with prompt directives, highlighting  
+  evolving LLM behavioral traits.       
                                         
-  40 pts | 19 comments |                
-  blog.janestreet.co                    
+  402 pts | 257 comments | twitter.com  
 [100] Index  [406] Prev  [408] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

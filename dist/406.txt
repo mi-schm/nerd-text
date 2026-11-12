@@ -1,18 +1,18 @@
-P406  NERD-TEXT 406   12.11.26 15:28 UTC
+P406  NERD-TEXT 406   26.12.26 11:40 UTC
 ========================================
   HACKER NEWS (6/10)                    
 ========================================
-> HN #6 | libreagi.com                  
-  LibreAGI: Torrenting Open AI          
+> HN #6 | news.ycombinator.com          
+  Ask HN: Hacker Fiction Books          
                                         
-  A decentralized BitTorrent tracker    
-  preserves vulnerable open-source      
-  artificial intelligence weights,      
-  ensuring research community access    
-  even if centralized host platforms    
-  delete them.                          
+  A popular community thread breaks away
+  from non-fiction technical guides to  
+  compile a definitive list of sci-fi,  
+  cyberpunk, and speculative fiction    
+  novels favored by software engineers. 
                                         
-  23 pts | 10 comments | libreagi.com   
+  443 pts | 693 comments |              
+  news.ycombinator.c                    
 [100] Index  [405] Prev  [407] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
