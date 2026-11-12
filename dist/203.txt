@@ -1,19 +1,19 @@
-P203  NERD-TEXT 203   12.11.26 15:28 UTC
+P203  NERD-TEXT 203   19.12.26 10:46 UTC
 ========================================
 SECURITY ADVISORY (3/5)                 
 ========================================
-> CVE-2026-20320                        
-  BroadWorks: XXE Data Leak Bug         
+> CVE-2026-146888                       
+  Mitel MiCollab: Unauth RCE Flaw       
                                         
-  An unauthenticated remote XXE flaw    
-  exposes sensitive server configuration
-  files on Cisco BroadWorks. CISA       
-  confirmed active exploitation,        
-  mandating remediation across federal  
-  systems by Nov 24.                    
+  Insufficient input validation lets    
+  unauthenticated remote attackers      
+  inject OS commands to seize enterprise
+  appliances. CISA flagged active abuse 
+  in the wild, setting an immediate     
+  patch deadline.                       
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-18 | Due:   
+  2026-12-21                            
 [100] Index  [202] Prev  [204] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-12T15:28:39.581288+00:00",
+  "generated_utc": "2026-12-19T10:46:27.807034+00:00",
   "pages": {
     "100": {
       "title": "INDEX",
@@ -21,12 +21,12 @@
         {
           "t": "link",
           "p": "201",
-          "s": "201  Outlook: Network Spoofing Flaw"
+          "s": "201  Acronis Plugin: Auth Bypass LPE"
         },
         {
           "t": "link",
           "p": "202",
-          "s": "202  Webtop: Media Transcoder Flaw"
+          "s": "202  Acronis Plugin: Command Injection"
         },
         {
           "t": "blank",
@@ -39,12 +39,12 @@
         {
           "t": "link",
           "p": "301",
-          "s": "301  id Software: Ex-Devs Form Studio"
+          "s": "301  Genesis: Phantom Gear Spotlight"
         },
         {
           "t": "link",
           "p": "302",
-          "s": "302  Gunpei Yokoi: Legacy Reassessed"
+          "s": "302  Rare: Tim Stamper Teases Rarities"
         },
         {
           "t": "blank",
@@ -57,17 +57,17 @@
         {
           "t": "link",
           "p": "401",
-          "s": "401  Quake 4: Open-Source Engine Out"
+          "s": "401  Anna's Archive: Preservation Push"
         },
         {
           "t": "link",
           "p": "402",
-          "s": "402  AMD: Mike Clark Details Zen 6"
+          "s": "402  P2P: Swarm Reseeds Anna's Archive"
         },
         {
           "t": "link",
           "p": "403",
-          "s": "403  Nvidia: CEO Transition Announced"
+          "s": "403  Web Decay: Enshittification Index"
         },
         {
           "t": "sep",
@@ -99,67 +99,67 @@
         {
           "t": "link",
           "p": "201",
-          "s": "201  Outlook: Network Spoofing Flaw"
+          "s": "201  Acronis Plugin: Auth Bypass LPE"
         },
         {
           "t": "body",
-          "s": "     CISA added a zero-interaction flaw"
+          "s": "     Flawed authorization inside the"
         },
         {
           "t": "body",
-          "s": "     to its Known Exploited..."
+          "s": "     system log collection module..."
         },
         {
           "t": "link",
           "p": "202",
-          "s": "202  Webtop: Media Transcoder Flaw"
+          "s": "202  Acronis Plugin: Command Injection"
         },
         {
           "t": "body",
-          "s": "     A resource transfer vulnerability"
+          "s": "     An OS command injection bug in the"
         },
         {
           "t": "body",
-          "s": "     enables authenticated users to..."
+          "s": "     Acronis Backup extension for..."
         },
         {
           "t": "link",
           "p": "203",
-          "s": "203  BroadWorks: XXE Data Leak Bug"
+          "s": "203  Mitel MiCollab: Unauth RCE Flaw"
         },
         {
           "t": "body",
-          "s": "     An unauthenticated remote XXE flaw"
+          "s": "     Insufficient input validation lets"
         },
         {
           "t": "body",
-          "s": "     exposes sensitive server..."
+          "s": "     unauthenticated remote attackers..."
         },
         {
           "t": "link",
           "p": "204",
-          "s": "204  Debian: Apache2 Security Update"
+          "s": "204  Debian: Dropbear Security Update"
         },
         {
           "t": "body",
-          "s": "     Debian issued DSA 6620-1 to resolve"
+          "s": "     Debian issued DSA-6722-1 to address"
         },
         {
           "t": "body",
-          "s": "     multiple security..."
+          "s": "     security flaws discovered in the..."
         },
         {
           "t": "link",
           "p": "205",
-          "s": "205  Ubuntu: Yodl Buffer Over-Read"
+          "s": "205  Ubuntu: Curl Netrc Auth Leak Fix"
         },
         {
           "t": "body",
-          "s": "     Canonical patched a buffer over-"
+          "s": "     Canonical patched a curl credential"
         },
         {
           "t": "body",
-          "s": "     read vulnerability in Yodl..."
+          "s": "     leak where passwords stored in..."
         },
         {
           "t": "nav",
@@ -168,7 +168,7 @@
       ]
     },
     "201": {
-      "title": "CVE-2026-124",
+      "title": "CVE-2026-152",
       "next": "202",
       "prev": "200",
       "lines": [
@@ -182,11 +182,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> CVE-2026-124194"
+          "s": "> CVE-2026-152070"
         },
         {
           "t": "sec_cyan",
-          "s": "  Outlook: Network Spoofing Flaw"
+          "s": "  Acronis Plugin: Auth Bypass LPE"
         },
         {
           "t": "blank",
@@ -194,27 +194,27 @@
         },
         {
           "t": "body",
-          "s": "  CISA added a zero-interaction flaw to"
+          "s": "  Flawed authorization inside the system"
         },
         {
           "t": "body",
-          "s": "  its Known Exploited Vulnerabilities"
+          "s": "  log collection module allows local"
         },
         {
           "t": "body",
-          "s": "  catalog. Remote unauthenticated"
+          "s": "  users to elevate privileges on cPanel"
         },
         {
           "t": "body",
-          "s": "  attackers can spoof network actions to"
+          "s": "  and WHM servers. CISA has added the"
         },
         {
           "t": "body",
-          "s": "  compromise target systems without user"
+          "s": "  vulnerability to its Known Exploited"
         },
         {
           "t": "body",
-          "s": "  prompts."
+          "s": "  catalog."
         },
         {
           "t": "blank",
@@ -222,11 +222,11 @@
         },
         {
           "t": "warn_red",
-          "s": "  CISA KEV | Added: 2026-11-10 | Due:"
+          "s": "  CISA KEV | Added: 2026-12-18 | Due:"
         },
         {
           "t": "warn_red",
-          "s": "  2026-11-24"
+          "s": "  2027-01-01"
         },
         {
           "t": "nav",
@@ -235,7 +235,7 @@
       ]
     },
     "202": {
-      "title": "CVE-2026-111",
+      "title": "CVE-2026-152",
       "next": "203",
       "prev": "201",
       "lines": [
@@ -249,11 +249,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> CVE-2026-111793"
+          "s": "> CVE-2026-152079"
         },
         {
           "t": "sec_cyan",
-          "s": "  Webtop: Media Transcoder Flaw"
+          "s": "  Acronis Plugin: Command Injection"
         },
         {
           "t": "blank",
@@ -261,27 +261,27 @@
         },
         {
           "t": "body",
-          "s": "  A resource transfer vulnerability"
+          "s": "  An OS command injection bug in the"
         },
         {
           "t": "body",
-          "s": "  enables authenticated users to convert"
+          "s": "  Acronis Backup extension for cPanel"
         },
         {
           "t": "body",
-          "s": "  unauthorized documents and breach"
+          "s": "  and WHM enables local attackers to"
         },
         {
           "t": "body",
-          "s": "  boundaries. CISA flags active"
+          "s": "  execute arbitrary system code with"
         },
         {
           "t": "body",
-          "s": "  exploitation, ordering federal patches"
+          "s": "  root access. Added to CISA KEV with"
         },
         {
           "t": "body",
-          "s": "  within two weeks."
+          "s": "  urgent patching due."
         },
         {
           "t": "blank",
@@ -289,11 +289,11 @@
         },
         {
           "t": "warn_red",
-          "s": "  CISA KEV | Added: 2026-11-10 | Due:"
+          "s": "  CISA KEV | Added: 2026-12-18 | Due:"
         },
         {
           "t": "warn_red",
-          "s": "  2026-11-24"
+          "s": "  2027-01-01"
         },
         {
           "t": "nav",
@@ -302,7 +302,7 @@
       ]
     },
     "203": {
-      "title": "CVE-2026-203",
+      "title": "CVE-2026-146",
       "next": "204",
       "prev": "202",
       "lines": [
@@ -316,11 +316,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> CVE-2026-20320"
+          "s": "> CVE-2026-146888"
         },
         {
           "t": "sec_cyan",
-          "s": "  BroadWorks: XXE Data Leak Bug"
+          "s": "  Mitel MiCollab: Unauth RCE Flaw"
         },
         {
           "t": "blank",
@@ -328,27 +328,27 @@
         },
         {
           "t": "body",
-          "s": "  An unauthenticated remote XXE flaw"
+          "s": "  Insufficient input validation lets"
         },
         {
           "t": "body",
-          "s": "  exposes sensitive server configuration"
+          "s": "  unauthenticated remote attackers"
         },
         {
           "t": "body",
-          "s": "  files on Cisco BroadWorks. CISA"
+          "s": "  inject OS commands to seize enterprise"
         },
         {
           "t": "body",
-          "s": "  confirmed active exploitation,"
+          "s": "  appliances. CISA flagged active abuse"
         },
         {
           "t": "body",
-          "s": "  mandating remediation across federal"
+          "s": "  in the wild, setting an immediate"
         },
         {
           "t": "body",
-          "s": "  systems by Nov 24."
+          "s": "  patch deadline."
         },
         {
           "t": "blank",
@@ -356,11 +356,11 @@
         },
         {
           "t": "warn_red",
-          "s": "  CISA KEV | Added: 2026-11-10 | Due:"
+          "s": "  CISA KEV | Added: 2026-12-18 | Due:"
         },
         {
           "t": "warn_red",
-          "s": "  2026-11-24"
+          "s": "  2026-12-21"
         },
         {
           "t": "nav",
@@ -387,7 +387,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  Debian: Apache2 Security Update"
+          "s": "  Debian: Dropbear Security Update"
         },
         {
           "t": "blank",
@@ -395,27 +395,27 @@
         },
         {
           "t": "body",
-          "s": "  Debian issued DSA 6620-1 to resolve"
+          "s": "  Debian issued DSA-6722-1 to address"
         },
         {
           "t": "body",
-          "s": "  multiple security vulnerabilities"
+          "s": "  security flaws discovered in the"
         },
         {
           "t": "body",
-          "s": "  within the Apache2 HTTP server suite."
+          "s": "  Dropbear lightweight SSH server and"
         },
         {
           "t": "body",
-          "s": "  Administrators are urged to upgrade"
+          "s": "  client suite. Administrators running"
         },
         {
           "t": "body",
-          "s": "  packages immediately to protect"
+          "s": "  Debian systems should apply package"
         },
         {
           "t": "body",
-          "s": "  production servers."
+          "s": "  updates immediately."
         },
         {
           "t": "blank",
@@ -423,7 +423,7 @@
         },
         {
           "t": "warn_red",
-          "s": "  Source: Debian DSA (2026-11-12)"
+          "s": "  Source: Debian DSA (2026-12-17)"
         },
         {
           "t": "nav",
@@ -450,7 +450,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  Ubuntu: Yodl Buffer Over-Read"
+          "s": "  Ubuntu: Curl Netrc Auth Leak Fix"
         },
         {
           "t": "blank",
@@ -458,27 +458,27 @@
         },
         {
           "t": "body",
-          "s": "  Canonical patched a buffer over-read"
+          "s": "  Canonical patched a curl credential"
         },
         {
           "t": "body",
-          "s": "  vulnerability in Yodl. Specially"
+          "s": "  leak where passwords stored in .netrc"
         },
         {
           "t": "body",
-          "s": "  crafted input could cause the document"
+          "s": "  files were sent to mismatched accounts"
         },
         {
           "t": "body",
-          "s": "  pre-parser to crash, triggering"
+          "s": "  during incomplete URL authentication"
         },
         {
           "t": "body",
-          "s": "  denial-of-service conditions on"
+          "s": "  requests. Upgrades are available for"
         },
         {
           "t": "body",
-          "s": "  impacted Ubuntu hosts."
+          "s": "  Ubuntu LTS."
         },
         {
           "t": "blank",
@@ -486,7 +486,7 @@
         },
         {
           "t": "warn_red",
-          "s": "  Source: Ubuntu USN (Wed, 11 Nov 2026)"
+          "s": "  Source: Ubuntu USN (Fri, 18 Dec 2026)"
         },
         {
           "t": "nav",
@@ -510,67 +510,67 @@
         {
           "t": "link",
           "p": "301",
-          "s": "301  id Software: Ex-Devs Form Studio"
+          "s": "301  Genesis: Phantom Gear Spotlight"
         },
         {
           "t": "body",
-          "s": "     Veteran developers laid off by"
+          "s": "     Our Random Game Saturday feature"
         },
         {
           "t": "body",
-          "s": "     Microsoft have banded together..."
+          "s": "     breaks tradition to showcase..."
         },
         {
           "t": "link",
           "p": "302",
-          "s": "302  Gunpei Yokoi: Legacy Reassessed"
+          "s": "302  Rare: Tim Stamper Teases Rarities"
         },
         {
           "t": "body",
-          "s": "     Colleagues revisit the lateral"
+          "s": "     Rare co-founder Tim Stamper has"
         },
         {
           "t": "body",
-          "s": "     thinking philosophy of the late..."
+          "s": "     teased the upcoming episode of..."
         },
         {
           "t": "link",
           "p": "303",
-          "s": "303  PS2 Slim: M.2 SATA SSD Mod Debuts"
+          "s": "303  Firmware: ArchGX For TurboGrafx"
         },
         {
           "t": "body",
-          "s": "     The M2 Slim hardware modification"
+          "s": "     ArchGX is open-source firmware for"
         },
         {
           "t": "body",
-          "s": "     enables internal M.2 SATA..."
+          "s": "     Hyperkin PC Engine hardware. It..."
         },
         {
           "t": "link",
           "p": "304",
-          "s": "304  RetroRGB: Weekly Roundup #539 Out"
+          "s": "304  Hardware: Fightbox R10 Rotary"
         },
         {
           "t": "body",
-          "s": "     Issue 539 recaps current CRT"
+          "s": "     Fightbox has expanded its USB"
         },
         {
           "t": "body",
-          "s": "     calibrations, scaler firmware..."
+          "s": "     arcade controller lineup by..."
         },
         {
           "t": "link",
           "p": "305",
-          "s": "305  RetroArch: Version 1.21.0 Launched"
+          "s": "305  Emulation: RetroArch 1.21.0 Out"
         },
         {
           "t": "body",
-          "s": "     The modular multi-system frontend"
+          "s": "     RetroArch 1.21.0 is officially"
         },
         {
           "t": "body",
-          "s": "     rolls out its latest maintenance..."
+          "s": "     available across supported..."
         },
         {
           "t": "nav",
@@ -597,7 +597,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  id Software: Ex-Devs Form Studio"
+          "s": "  Genesis: Phantom Gear Spotlight"
         },
         {
           "t": "blank",
@@ -605,27 +605,23 @@
         },
         {
           "t": "body",
-          "s": "  Veteran developers laid off by"
+          "s": "  Our Random Game Saturday feature"
         },
         {
           "t": "body",
-          "s": "  Microsoft have banded together to"
+          "s": "  breaks tradition to showcase Phantom"
         },
         {
           "t": "body",
-          "s": "  found an independent game studio,"
+          "s": "  Gear, a brand-new homebrew platformer"
         },
         {
           "t": "body",
-          "s": "  aiming to preserve their classic"
+          "s": "  developed specifically for the Sega"
         },
         {
           "t": "body",
-          "s": "  shooter craft outside corporate"
-        },
-        {
-          "t": "body",
-          "s": "  ownership."
+          "s": "  Genesis and Mega Drive hardware."
         },
         {
           "t": "blank",
@@ -633,7 +629,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  Source: TimeExt (Thu, 12 Nov 2026)"
+          "s": "  Source: TimeExt (Sat, 19 Dec 2026)"
         },
         {
           "t": "nav",
@@ -660,7 +656,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  Gunpei Yokoi: Legacy Reassessed"
+          "s": "  Rare: Tim Stamper Teases Rarities"
         },
         {
           "t": "blank",
@@ -668,27 +664,23 @@
         },
         {
           "t": "body",
-          "s": "  Colleagues revisit the lateral"
+          "s": "  Rare co-founder Tim Stamper has teased"
         },
         {
           "t": "body",
-          "s": "  thinking philosophy of the late Game"
+          "s": "  the upcoming episode of In Tim's"
         },
         {
           "t": "body",
-          "s": "  Boy inventor and Game & Watch pioneer,"
+          "s": "  World, a video series showcasing rare"
         },
         {
           "t": "body",
-          "s": "  whose hardware design tenets still"
+          "s": "  development assets and untold history"
         },
         {
           "t": "body",
-          "s": "  guide modern portable console"
-        },
-        {
-          "t": "body",
-          "s": "  creation."
+          "s": "  pulled from the legendary studio."
         },
         {
           "t": "blank",
@@ -696,7 +688,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  Source: TimeExt (Thu, 12 Nov 2026)"
+          "s": "  Source: TimeExt (Fri, 18 Dec 2026)"
         },
         {
           "t": "nav",
@@ -723,7 +715,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  PS2 Slim: M.2 SATA SSD Mod Debuts"
+          "s": "  Firmware: ArchGX For TurboGrafx"
         },
         {
           "t": "blank",
@@ -731,23 +723,27 @@
         },
         {
           "t": "body",
-          "s": "  The M2 Slim hardware modification"
+          "s": "  ArchGX is open-source firmware for"
         },
         {
           "t": "body",
-          "s": "  enables internal M.2 SATA storage"
+          "s": "  Hyperkin PC Engine hardware. It"
         },
         {
           "t": "body",
-          "s": "  inside SCPH-700XX revision consoles,"
+          "s": "  enables original HuCard compatibility"
         },
         {
           "t": "body",
-          "s": "  eliminating slow USB 1.1 bottlenecks"
+          "s": "  while adding modern USB storage"
         },
         {
           "t": "body",
-          "s": "  for faster Open PS2 Loader playback."
+          "s": "  loading support for classic homebrew"
+        },
+        {
+          "t": "body",
+          "s": "  titles."
         },
         {
           "t": "blank",
@@ -755,7 +751,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  Source: RetroRGB (Wed, 11 Nov 2026)"
+          "s": "  Source: RetroRGB (Thu, 17 Dec 2026)"
         },
         {
           "t": "nav",
@@ -782,7 +778,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  RetroRGB: Weekly Roundup #539 Out"
+          "s": "  Hardware: Fightbox R10 Rotary"
         },
         {
           "t": "blank",
@@ -790,23 +786,23 @@
         },
         {
           "t": "body",
-          "s": "  Issue 539 recaps current CRT"
+          "s": "  Fightbox has expanded its USB arcade"
         },
         {
           "t": "body",
-          "s": "  calibrations, scaler firmware updates,"
+          "s": "  controller lineup by launching two new"
         },
         {
           "t": "body",
-          "s": "  flash carts, and community hardware"
+          "s": "  variants of the R10 model, featuring"
         },
         {
           "t": "body",
-          "s": "  projects across video formats and all"
+          "s": "  an authentic LS-30-style rotary stick"
         },
         {
           "t": "body",
-          "s": "  major audio streaming feeds."
+          "s": "  for classic arcade inputs."
         },
         {
           "t": "blank",
@@ -814,7 +810,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  Source: RetroRGB (Wed, 11 Nov 2026)"
+          "s": "  Source: RetroRGB (Wed, 16 Dec 2026)"
         },
         {
           "t": "nav",
@@ -841,7 +837,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  RetroArch: Version 1.21.0 Launched"
+          "s": "  Emulation: RetroArch 1.21.0 Out"
         },
         {
           "t": "blank",
@@ -849,27 +845,23 @@
         },
         {
           "t": "body",
-          "s": "  The modular multi-system frontend"
+          "s": "  RetroArch 1.21.0 is officially"
         },
         {
           "t": "body",
-          "s": "  rolls out its latest maintenance"
+          "s": "  available across supported platforms."
         },
         {
           "t": "body",
-          "s": "  release, delivering core stability"
+          "s": "  The update brings core enhancements"
         },
         {
           "t": "body",
-          "s": "  patches, input latency improvements,"
+          "s": "  and bug fixes, continuing the team's"
         },
         {
           "t": "body",
-          "s": "  and updated shader pipeline"
-        },
-        {
-          "t": "body",
-          "s": "  compatibility."
+          "s": "  mission of open preservation."
         },
         {
           "t": "blank",
@@ -901,52 +893,52 @@
         {
           "t": "link",
           "p": "401",
-          "s": "401  Quake 4: Open-Source Engine Out"
+          "s": "401  Anna's Archive: Preservation Push"
         },
         {
           "t": "link",
           "p": "402",
-          "s": "402  AMD: Mike Clark Details Zen 6"
+          "s": "402  P2P: Swarm Reseeds Anna's Archive"
         },
         {
           "t": "link",
           "p": "403",
-          "s": "403  Nvidia: CEO Transition Announced"
+          "s": "403  Web Decay: Enshittification Index"
         },
         {
           "t": "link",
           "p": "404",
-          "s": "404  Curry On: Software Correctness"
+          "s": "404  Gemini Helium: Fast AI For Scale"
         },
         {
           "t": "link",
           "p": "405",
-          "s": "405  Nvidia: Jensen Huang Steps Down"
+          "s": "405  Anthropic: Rattle Language Debuts"
         },
         {
           "t": "link",
           "p": "406",
-          "s": "406  LibreAGI: Torrenting Open AI"
+          "s": "406  Meta: Muse Glimmer 1.5 Rollout"
         },
         {
           "t": "link",
           "p": "407",
-          "s": "407  Jane Street: LLM Dev Workflow"
+          "s": "407  Anthropic: Expanded AI Safeguards"
         },
         {
           "t": "link",
           "p": "408",
-          "s": "408  Nvidia: Stock Plunge Amid Exit"
+          "s": "408  Rattle: Parser Bugs Found in Code"
         },
         {
           "t": "link",
           "p": "409",
-          "s": "409  Jane Street: Socratic AI Tutor"
+          "s": "409  Bundestag: IP Retention Passed"
         },
         {
           "t": "link",
           "p": "410",
-          "s": "410  Bootvine: Systemd Tree Visualizer"
+          "s": "410  HMRC: Unpatched Server Breach"
         },
         {
           "t": "blank",
@@ -977,11 +969,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #1 | moddb.com"
+          "s": "> HN #1 | murugappan.com"
         },
         {
           "t": "sec_cyan",
-          "s": "  Quake 4: Open-Source Engine Out"
+          "s": "  Anna's Archive: Preservation Push"
         },
         {
           "t": "blank",
@@ -989,27 +981,27 @@
         },
         {
           "t": "body",
-          "s": "  The openQ4 project brings native"
+          "s": "  Supporters rally to protect Anna's"
         },
         {
           "t": "body",
-          "s": "  modern OS support to the classic id"
+          "s": "  Archive amid mounting legal"
         },
         {
           "t": "body",
-          "s": "  Tech 4 shooter. Players gain"
+          "s": "  crackdowns. Advocates stress the"
         },
         {
           "t": "body",
-          "s": "  widescreen scaling, high-refresh"
+          "s": "  shadow library's vital role in"
         },
         {
           "t": "body",
-          "s": "  rates, and full Linux or Steam Deck"
+          "s": "  preserving open access to world"
         },
         {
           "t": "body",
-          "s": "  compatibility."
+          "s": "  literature and scientific research"
         },
         {
           "t": "blank",
@@ -1017,7 +1009,11 @@
         },
         {
           "t": "warn_grn",
-          "s": "  47 pts | 16 comments | moddb.com"
+          "s": "  1224 pts | 320 comments |"
+        },
+        {
+          "t": "warn_grn",
+          "s": "  murugappan.com"
         },
         {
           "t": "nav",
@@ -1040,11 +1036,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #2 | chipsandcheese.com"
+          "s": "> HN #2 | project-elyx.github.io"
         },
         {
           "t": "sec_cyan",
-          "s": "  AMD: Mike Clark Details Zen 6"
+          "s": "  P2P: Swarm Reseeds Anna's Archive"
         },
         {
           "t": "blank",
@@ -1052,27 +1048,27 @@
         },
         {
           "t": "body",
-          "s": "  Chief architect Mike Clark unpacks"
+          "s": "  A community project coordinates"
         },
         {
           "t": "body",
-          "s": "  design philosophies behind the"
+          "s": "  distributed BitTorrent seeding for"
         },
         {
           "t": "body",
-          "s": "  upcoming microarchitecture, exploring"
+          "s": "  Anna's Archive. Volunteers allocate"
         },
         {
           "t": "body",
-          "s": "  execution width, cache layouts, and"
+          "s": "  local disk space while automation"
         },
         {
           "t": "body",
-          "s": "  power scaling for next-generation"
+          "s": "  scripts prioritize critical,"
         },
         {
           "t": "body",
-          "s": "  silicon."
+          "s": "  vulnerable catalog torrents."
         },
         {
           "t": "blank",
@@ -1080,11 +1076,11 @@
         },
         {
           "t": "warn_grn",
-          "s": "  39 pts | 0 comments |"
+          "s": "  1183 pts | 325 comments | project-"
         },
         {
           "t": "warn_grn",
-          "s": "  chipsandcheese.com"
+          "s": "  elyx.githu"
         },
         {
           "t": "nav",
@@ -1107,11 +1103,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #3 | nvidianews.nvidia.com"
+          "s": "> HN #3 | enshittification.peng.ly"
         },
         {
           "t": "sec_cyan",
-          "s": "  Nvidia: CEO Transition Announced"
+          "s": "  Web Decay: Enshittification Index"
         },
         {
           "t": "blank",
@@ -1119,27 +1115,27 @@
         },
         {
           "t": "body",
-          "s": "  The semiconductor giant confirms an"
+          "s": "  A new index tracks degradation across"
         },
         {
           "t": "body",
-          "s": "  immediate executive leadership"
+          "s": "  158 tech services since 2005. The"
         },
         {
           "t": "body",
-          "s": "  handover following decades of market-"
+          "s": "  monitor records price hikes, feature"
         },
         {
           "t": "body",
-          "s": "  defining GPU and AI hardware"
+          "s": "  removals, and ad creep, documenting"
         },
         {
           "t": "body",
-          "s": "  dominance, triggering massive industry"
+          "s": "  how dominant platforms steadily erode"
         },
         {
           "t": "body",
-          "s": "  reaction."
+          "s": "  user value."
         },
         {
           "t": "blank",
@@ -1147,11 +1143,11 @@
         },
         {
           "t": "warn_grn",
-          "s": "  926 pts | 739 comments |"
+          "s": "  817 pts | 487 comments |"
         },
         {
           "t": "warn_grn",
-          "s": "  nvidianews.nvidia."
+          "s": "  enshittification.p"
         },
         {
           "t": "nav",
@@ -1174,11 +1170,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #4 | pron.github.io"
+          "s": "> HN #4 | blog.google"
         },
         {
           "t": "sec_cyan",
-          "s": "  Curry On: Software Correctness"
+          "s": "  Gemini Helium: Fast AI For Scale"
         },
         {
           "t": "blank",
@@ -1186,27 +1182,27 @@
         },
         {
           "t": "body",
-          "s": "  Ron Pressler examines the mathematical"
+          "s": "  Google launched Gemini Helium, a"
         },
         {
           "t": "body",
-          "s": "  limits and pragmatic realities of"
+          "s": "  lightweight model architecture"
         },
         {
           "t": "body",
-          "s": "  program verification, comparing formal"
+          "s": "  optimized for high-volume workloads."
         },
         {
           "t": "body",
-          "s": "  proofs against empirical testing"
+          "s": "  The release aims at ultra-low latency"
         },
         {
           "t": "body",
-          "s": "  models across complex distributed"
+          "s": "  and reduced inference costs for real-"
         },
         {
           "t": "body",
-          "s": "  systems."
+          "s": "  time production tasks."
         },
         {
           "t": "blank",
@@ -1214,7 +1210,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  208 pts | 90 comments | pron.github.io"
+          "s": "  706 pts | 578 comments | blog.google"
         },
         {
           "t": "nav",
@@ -1237,11 +1233,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #5 | reuters.com"
+          "s": "> HN #5 | github.com"
         },
         {
           "t": "sec_cyan",
-          "s": "  Nvidia: Jensen Huang Steps Down"
+          "s": "  Anthropic: Rattle Language Debuts"
         },
         {
           "t": "blank",
@@ -1249,23 +1245,27 @@
         },
         {
           "t": "body",
-          "s": "  Jensen Huang has abruptly vacated his"
+          "s": "  Anthropic published Rattle, a new"
         },
         {
           "t": "body",
-          "s": "  chief executive role at the chipmaker."
+          "s": "  programming language featuring a Rust-"
         },
         {
           "t": "body",
-          "s": "  The immediate departure shocks global"
+          "s": "  inspired syntax. Designed for high"
         },
         {
           "t": "body",
-          "s": "  tech markets, prompting swift"
+          "s": "  reliability, the project emphasizes a"
         },
         {
           "t": "body",
-          "s": "  succession planning across the board."
+          "s": "  formally verified parser to guarantee"
+        },
+        {
+          "t": "body",
+          "s": "  secure parsing."
         },
         {
           "t": "blank",
@@ -1273,7 +1273,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  282 pts | 148 comments | reuters.com"
+          "s": "  675 pts | 389 comments | github.com"
         },
         {
           "t": "nav",
@@ -1296,11 +1296,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #6 | libreagi.com"
+          "s": "> HN #6 | dev.meta.ai"
         },
         {
           "t": "sec_cyan",
-          "s": "  LibreAGI: Torrenting Open AI"
+          "s": "  Meta: Muse Glimmer 1.5 Rollout"
         },
         {
           "t": "blank",
@@ -1308,27 +1308,27 @@
         },
         {
           "t": "body",
-          "s": "  A decentralized BitTorrent tracker"
+          "s": "  Meta announced Muse Glimmer 1.5,"
         },
         {
           "t": "body",
-          "s": "  preserves vulnerable open-source"
+          "s": "  updating its generative model line for"
         },
         {
           "t": "body",
-          "s": "  artificial intelligence weights,"
+          "s": "  developers and enterprises. The"
         },
         {
           "t": "body",
-          "s": "  ensuring research community access"
+          "s": "  release refines multimodal processing"
         },
         {
           "t": "body",
-          "s": "  even if centralized host platforms"
+          "s": "  performance and improves reasoning"
         },
         {
           "t": "body",
-          "s": "  delete them."
+          "s": "  across complex tasks."
         },
         {
           "t": "blank",
@@ -1336,7 +1336,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  23 pts | 10 comments | libreagi.com"
+          "s": "  553 pts | 173 comments | dev.meta.ai"
         },
         {
           "t": "nav",
@@ -1359,11 +1359,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #7 | blog.janestreet.com"
+          "s": "> HN #7 | anthropic.com"
         },
         {
           "t": "sec_cyan",
-          "s": "  Jane Street: LLM Dev Workflow"
+          "s": "  Anthropic: Expanded AI Safeguards"
         },
         {
           "t": "blank",
@@ -1371,27 +1371,27 @@
         },
         {
           "t": "body",
-          "s": "  The quantitative trading firm outlines"
+          "s": "  Anthropic updated its safety policies"
         },
         {
           "t": "body",
-          "s": "  how engineering teams integrate large"
+          "s": "  and internal governance to contain"
         },
         {
           "t": "body",
-          "s": "  language models into internal"
+          "s": "  frontier model risks. The framework"
         },
         {
           "t": "body",
-          "s": "  development pipelines without"
+          "s": "  introduces stricter testing protocols"
         },
         {
           "t": "body",
-          "s": "  sacrificing rigorous OCaml correctness"
+          "s": "  and deployment barriers for advanced"
         },
         {
           "t": "body",
-          "s": "  standards."
+          "s": "  AI systems."
         },
         {
           "t": "blank",
@@ -1399,11 +1399,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  40 pts | 19 comments |"
-        },
-        {
-          "t": "warn_grn",
-          "s": "  blog.janestreet.co"
+          "s": "  533 pts | 561 comments | anthropic.com"
         },
         {
           "t": "nav",
@@ -1426,11 +1422,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #8 | bbc.co.uk"
+          "s": "> HN #8 | modulovalue.com"
         },
         {
           "t": "sec_cyan",
-          "s": "  Nvidia: Stock Plunge Amid Exit"
+          "s": "  Rattle: Parser Bugs Found in Code"
         },
         {
           "t": "blank",
@@ -1438,27 +1434,27 @@
         },
         {
           "t": "body",
-          "s": "  Shares tumble sharply following the"
+          "s": "  A security researcher found three"
         },
         {
           "t": "body",
-          "s": "  sudden resignation of the firm's"
+          "s": "  syntactic bugs in Anthropic's Rattle"
         },
         {
           "t": "body",
-          "s": "  founding executive, as controversy and"
+          "s": "  language. Despite marketing its parser"
         },
         {
           "t": "body",
-          "s": "  national security allegations ignite"
+          "s": "  as formally verified, edge-case"
         },
         {
           "t": "body",
-          "s": "  intense scrutiny across global"
+          "s": "  grammar oversights bypassed"
         },
         {
           "t": "body",
-          "s": "  financial markets."
+          "s": "  verification guarantees."
         },
         {
           "t": "blank",
@@ -1466,7 +1462,11 @@
         },
         {
           "t": "warn_grn",
-          "s": "  140 pts | 73 comments | bbc.co.uk"
+          "s": "  479 pts | 115 comments |"
+        },
+        {
+          "t": "warn_grn",
+          "s": "  modulovalue.com"
         },
         {
           "t": "nav",
@@ -1489,11 +1489,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #9 | github.com"
+          "s": "> HN #9 | bundestag.de"
         },
         {
           "t": "sec_cyan",
-          "s": "  Jane Street: Socratic AI Tutor"
+          "s": "  Bundestag: IP Retention Passed"
         },
         {
           "t": "blank",
@@ -1501,27 +1501,27 @@
         },
         {
           "t": "body",
-          "s": "  An open agent specification guides"
+          "s": "  The German Bundestag voted to"
         },
         {
           "t": "body",
-          "s": "  autonomous models to teach complex"
+          "s": "  introduce mandatory IP address"
         },
         {
           "t": "body",
-          "s": "  concepts via targeted questioning,"
+          "s": "  retention for internet service"
         },
         {
           "t": "body",
-          "s": "  fostering deep conceptual"
+          "s": "  providers. Lawmakers approved the"
         },
         {
           "t": "body",
-          "s": "  understanding rather than merely"
+          "s": "  measure to aid criminal investigations"
         },
         {
           "t": "body",
-          "s": "  emitting direct answers."
+          "s": "  despite strict privacy concerns."
         },
         {
           "t": "blank",
@@ -1529,7 +1529,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  489 pts | 112 comments | github.com"
+          "s": "  470 pts | 368 comments | bundestag.de"
         },
         {
           "t": "nav",
@@ -1552,11 +1552,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #10 | codeberg.org"
+          "s": "> HN #10 | therecord.media"
         },
         {
           "t": "sec_cyan",
-          "s": "  Bootvine: Systemd Tree Visualizer"
+          "s": "  HMRC: Unpatched Server Breach"
         },
         {
           "t": "blank",
@@ -1564,27 +1564,27 @@
         },
         {
           "t": "body",
-          "s": "  A Linux boot visualization utility"
+          "s": "  UK tax agency HMRC suffered a cyber"
         },
         {
           "t": "body",
-          "s": "  renders active systemd services as an"
+          "s": "  intrusion after knowingly leaving a"
         },
         {
           "t": "body",
-          "s": "  evolving organic vine, transforming"
+          "s": "  six-year-old server vulnerability"
         },
         {
           "t": "body",
-          "s": "  cryptic startup diagnostics into an"
+          "s": "  unpatched. Officials failed to"
         },
         {
           "t": "body",
-          "s": "  intuitive, real-time graphical process"
+          "s": "  mitigate the critical flaw prior to"
         },
         {
           "t": "body",
-          "s": "  tree."
+          "s": "  malicious exploitation."
         },
         {
           "t": "blank",
@@ -1592,7 +1592,11 @@
         },
         {
           "t": "warn_grn",
-          "s": "  234 pts | 93 comments | codeberg.org"
+          "s": "  468 pts | 89 comments |"
+        },
+        {
+          "t": "warn_grn",
+          "s": "  therecord.media"
         },
         {
           "t": "nav",
@@ -1655,7 +1659,7 @@
         },
         {
           "t": "body",
-          "s": "Last build: 12.11.26 15:28 UTC"
+          "s": "Last build: 19.12.26 10:46 UTC"
         },
         {
           "t": "nav",

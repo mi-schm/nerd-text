@@ -1,19 +1,19 @@
-P100  NERD-TEXT 100   12.11.26 15:28 UTC
+P100  NERD-TEXT 100   19.12.26 10:46 UTC
 ========================================
   NERD-TEXT // TECH & RETRO TELETEXT    
 ========================================
 SECURITY & LINUX ADVISORIES     [200]   
-201  Outlook: Network Spoofing Flaw     
-202  Webtop: Media Transcoder Flaw      
+201  Acronis Plugin: Auth Bypass LPE    
+202  Acronis Plugin: Command Injection  
                                         
 RETRO GAMING & HANDHELDS        [300]   
-301  id Software: Ex-Devs Form Studio   
-302  Gunpei Yokoi: Legacy Reassessed    
+301  Genesis: Phantom Gear Spotlight    
+302  Rare: Tim Stamper Teases Rarities  
                                         
 TOP 10 HACKER NEWS              [400]   
-401  Quake 4: Open-Source Engine Out    
-402  AMD: Mike Clark Details Zen 6      
-403  Nvidia: CEO Transition Announced   
+401  Anna's Archive: Preservation Push  
+402  P2P: Swarm Reseeds Anna's Archive  
+403  Web Decay: Enshittification Index  
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 [200] Sec  [300] Retro  [400] HN  [999] 
@@ -22,259 +22,257 @@ AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P200  NERD-TEXT 200   12.11.26 15:28 UTC
+P200  NERD-TEXT 200   19.12.26 10:46 UTC
 ========================================
 CISA KEV & LINUX SECURITY (DSA/USN)     
 ========================================
-201  Outlook: Network Spoofing Flaw     
-     CISA added a zero-interaction flaw 
-     to its Known Exploited...          
-202  Webtop: Media Transcoder Flaw      
-     A resource transfer vulnerability  
-     enables authenticated users to...  
-203  BroadWorks: XXE Data Leak Bug      
-     An unauthenticated remote XXE flaw 
-     exposes sensitive server...        
-204  Debian: Apache2 Security Update    
-     Debian issued DSA 6620-1 to resolve
-     multiple security...               
-205  Ubuntu: Yodl Buffer Over-Read      
-     Canonical patched a buffer over-   
-     read vulnerability in Yodl...      
+201  Acronis Plugin: Auth Bypass LPE    
+     Flawed authorization inside the    
+     system log collection module...    
+202  Acronis Plugin: Command Injection  
+     An OS command injection bug in the 
+     Acronis Backup extension for...    
+203  Mitel MiCollab: Unauth RCE Flaw    
+     Insufficient input validation lets 
+     unauthenticated remote attackers...
+204  Debian: Dropbear Security Update   
+     Debian issued DSA-6722-1 to address
+     security flaws discovered in the...
+205  Ubuntu: Curl Netrc Auth Leak Fix   
+     Canonical patched a curl credential
+     leak where passwords stored in...  
 [100] Index      [201] Details     [300]
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P201  NERD-TEXT 201   12.11.26 15:28 UTC
+P201  NERD-TEXT 201   19.12.26 10:46 UTC
 ========================================
 SECURITY ADVISORY (1/5)                 
 ========================================
-> CVE-2026-124194                       
-  Outlook: Network Spoofing Flaw        
+> CVE-2026-152070                       
+  Acronis Plugin: Auth Bypass LPE       
                                         
-  CISA added a zero-interaction flaw to 
-  its Known Exploited Vulnerabilities   
-  catalog. Remote unauthenticated       
-  attackers can spoof network actions to
-  compromise target systems without user
-  prompts.                              
+  Flawed authorization inside the system
+  log collection module allows local    
+  users to elevate privileges on cPanel 
+  and WHM servers. CISA has added the   
+  vulnerability to its Known Exploited  
+  catalog.                              
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-18 | Due:   
+  2027-01-01                            
 [100] Index  [200] Prev  [202] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P202  NERD-TEXT 202   12.11.26 15:28 UTC
+P202  NERD-TEXT 202   19.12.26 10:46 UTC
 ========================================
 SECURITY ADVISORY (2/5)                 
 ========================================
-> CVE-2026-111793                       
-  Webtop: Media Transcoder Flaw         
+> CVE-2026-152079                       
+  Acronis Plugin: Command Injection     
                                         
-  A resource transfer vulnerability     
-  enables authenticated users to convert
-  unauthorized documents and breach     
-  boundaries. CISA flags active         
-  exploitation, ordering federal patches
-  within two weeks.                     
+  An OS command injection bug in the    
+  Acronis Backup extension for cPanel   
+  and WHM enables local attackers to    
+  execute arbitrary system code with    
+  root access. Added to CISA KEV with   
+  urgent patching due.                  
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-18 | Due:   
+  2027-01-01                            
 [100] Index  [201] Prev  [203] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P203  NERD-TEXT 203   12.11.26 15:28 UTC
+P203  NERD-TEXT 203   19.12.26 10:46 UTC
 ========================================
 SECURITY ADVISORY (3/5)                 
 ========================================
-> CVE-2026-20320                        
-  BroadWorks: XXE Data Leak Bug         
+> CVE-2026-146888                       
+  Mitel MiCollab: Unauth RCE Flaw       
                                         
-  An unauthenticated remote XXE flaw    
-  exposes sensitive server configuration
-  files on Cisco BroadWorks. CISA       
-  confirmed active exploitation,        
-  mandating remediation across federal  
-  systems by Nov 24.                    
+  Insufficient input validation lets    
+  unauthenticated remote attackers      
+  inject OS commands to seize enterprise
+  appliances. CISA flagged active abuse 
+  in the wild, setting an immediate     
+  patch deadline.                       
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-18 | Due:   
+  2026-12-21                            
 [100] Index  [202] Prev  [204] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P204  NERD-TEXT 204   12.11.26 15:28 UTC
+P204  NERD-TEXT 204   19.12.26 10:46 UTC
 ========================================
 SECURITY ADVISORY (4/5)                 
 ========================================
 > DEBIAN DSA                            
-  Debian: Apache2 Security Update       
+  Debian: Dropbear Security Update      
                                         
-  Debian issued DSA 6620-1 to resolve   
-  multiple security vulnerabilities     
-  within the Apache2 HTTP server suite. 
-  Administrators are urged to upgrade   
-  packages immediately to protect       
-  production servers.                   
+  Debian issued DSA-6722-1 to address   
+  security flaws discovered in the      
+  Dropbear lightweight SSH server and   
+  client suite. Administrators running  
+  Debian systems should apply package   
+  updates immediately.                  
                                         
-  Source: Debian DSA (2026-11-12)       
+  Source: Debian DSA (2026-12-17)       
 [100] Index  [203] Prev  [205] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P205  NERD-TEXT 205   12.11.26 15:28 UTC
+P205  NERD-TEXT 205   19.12.26 10:46 UTC
 ========================================
 SECURITY ADVISORY (5/5)                 
 ========================================
 > UBUNTU USN                            
-  Ubuntu: Yodl Buffer Over-Read         
+  Ubuntu: Curl Netrc Auth Leak Fix      
                                         
-  Canonical patched a buffer over-read  
-  vulnerability in Yodl. Specially      
-  crafted input could cause the document
-  pre-parser to crash, triggering       
-  denial-of-service conditions on       
-  impacted Ubuntu hosts.                
+  Canonical patched a curl credential   
+  leak where passwords stored in .netrc 
+  files were sent to mismatched accounts
+  during incomplete URL authentication  
+  requests. Upgrades are available for  
+  Ubuntu LTS.                           
                                         
-  Source: Ubuntu USN (Wed, 11 Nov 2026) 
+  Source: Ubuntu USN (Fri, 18 Dec 2026) 
 [100] Index  [204] Prev  [300] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P300  NERD-TEXT 300   12.11.26 15:28 UTC
+P300  NERD-TEXT 300   19.12.26 10:46 UTC
 ========================================
 RETRO GAMING, HANDHELDS & ROMHACKS      
 ========================================
-301  id Software: Ex-Devs Form Studio   
-     Veteran developers laid off by     
-     Microsoft have banded together...  
-302  Gunpei Yokoi: Legacy Reassessed    
-     Colleagues revisit the lateral     
-     thinking philosophy of the late... 
-303  PS2 Slim: M.2 SATA SSD Mod Debuts  
-     The M2 Slim hardware modification  
-     enables internal M.2 SATA...       
-304  RetroRGB: Weekly Roundup #539 Out  
-     Issue 539 recaps current CRT       
-     calibrations, scaler firmware...   
-305  RetroArch: Version 1.21.0 Launched 
-     The modular multi-system frontend  
-     rolls out its latest maintenance...
+301  Genesis: Phantom Gear Spotlight    
+     Our Random Game Saturday feature   
+     breaks tradition to showcase...    
+302  Rare: Tim Stamper Teases Rarities  
+     Rare co-founder Tim Stamper has    
+     teased the upcoming episode of...  
+303  Firmware: ArchGX For TurboGrafx    
+     ArchGX is open-source firmware for 
+     Hyperkin PC Engine hardware. It... 
+304  Hardware: Fightbox R10 Rotary      
+     Fightbox has expanded its USB      
+     arcade controller lineup by...     
+305  Emulation: RetroArch 1.21.0 Out    
+     RetroArch 1.21.0 is officially     
+     available across supported...      
 [100] Index      [301] Details     [400]
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P301  NERD-TEXT 301   12.11.26 15:28 UTC
+P301  NERD-TEXT 301   19.12.26 10:46 UTC
 ========================================
 RETRO LOG (1/5)                         
 ========================================
 > TIMEEXT                               
-  id Software: Ex-Devs Form Studio      
+  Genesis: Phantom Gear Spotlight       
                                         
-  Veteran developers laid off by        
-  Microsoft have banded together to     
-  found an independent game studio,     
-  aiming to preserve their classic      
-  shooter craft outside corporate       
-  ownership.                            
+  Our Random Game Saturday feature      
+  breaks tradition to showcase Phantom  
+  Gear, a brand-new homebrew platformer 
+  developed specifically for the Sega   
+  Genesis and Mega Drive hardware.      
                                         
-  Source: TimeExt (Thu, 12 Nov 2026)    
+  Source: TimeExt (Sat, 19 Dec 2026)    
 [100] Index  [300] Prev  [302] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P302  NERD-TEXT 302   12.11.26 15:28 UTC
+P302  NERD-TEXT 302   19.12.26 10:46 UTC
 ========================================
 RETRO LOG (2/5)                         
 ========================================
 > TIMEEXT                               
-  Gunpei Yokoi: Legacy Reassessed       
+  Rare: Tim Stamper Teases Rarities     
                                         
-  Colleagues revisit the lateral        
-  thinking philosophy of the late Game  
-  Boy inventor and Game & Watch pioneer,
-  whose hardware design tenets still    
-  guide modern portable console         
-  creation.                             
+  Rare co-founder Tim Stamper has teased
+  the upcoming episode of In Tim's      
+  World, a video series showcasing rare 
+  development assets and untold history 
+  pulled from the legendary studio.     
                                         
-  Source: TimeExt (Thu, 12 Nov 2026)    
+  Source: TimeExt (Fri, 18 Dec 2026)    
 [100] Index  [301] Prev  [303] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P303  NERD-TEXT 303   12.11.26 15:28 UTC
+P303  NERD-TEXT 303   19.12.26 10:46 UTC
 ========================================
 RETRO LOG (3/5)                         
 ========================================
 > RETRORGB                              
-  PS2 Slim: M.2 SATA SSD Mod Debuts     
+  Firmware: ArchGX For TurboGrafx       
                                         
-  The M2 Slim hardware modification     
-  enables internal M.2 SATA storage     
-  inside SCPH-700XX revision consoles,  
-  eliminating slow USB 1.1 bottlenecks  
-  for faster Open PS2 Loader playback.  
+  ArchGX is open-source firmware for    
+  Hyperkin PC Engine hardware. It       
+  enables original HuCard compatibility 
+  while adding modern USB storage       
+  loading support for classic homebrew  
+  titles.                               
                                         
-  Source: RetroRGB (Wed, 11 Nov 2026)   
+  Source: RetroRGB (Thu, 17 Dec 2026)   
 [100] Index  [302] Prev  [304] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P304  NERD-TEXT 304   12.11.26 15:28 UTC
+P304  NERD-TEXT 304   19.12.26 10:46 UTC
 ========================================
 RETRO LOG (4/5)                         
 ========================================
 > RETRORGB                              
-  RetroRGB: Weekly Roundup #539 Out     
+  Hardware: Fightbox R10 Rotary         
                                         
-  Issue 539 recaps current CRT          
-  calibrations, scaler firmware updates,
-  flash carts, and community hardware   
-  projects across video formats and all 
-  major audio streaming feeds.          
+  Fightbox has expanded its USB arcade  
+  controller lineup by launching two new
+  variants of the R10 model, featuring  
+  an authentic LS-30-style rotary stick 
+  for classic arcade inputs.            
                                         
-  Source: RetroRGB (Wed, 11 Nov 2026)   
+  Source: RetroRGB (Wed, 16 Dec 2026)   
 [100] Index  [303] Prev  [305] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P305  NERD-TEXT 305   12.11.26 15:28 UTC
+P305  NERD-TEXT 305   19.12.26 10:46 UTC
 ========================================
 RETRO LOG (5/5)                         
 ========================================
 > LIBRETRO                              
-  RetroArch: Version 1.21.0 Launched    
+  Emulation: RetroArch 1.21.0 Out       
                                         
-  The modular multi-system frontend     
-  rolls out its latest maintenance      
-  release, delivering core stability    
-  patches, input latency improvements,  
-  and updated shader pipeline           
-  compatibility.                        
+  RetroArch 1.21.0 is officially        
+  available across supported platforms. 
+  The update brings core enhancements   
+  and bug fixes, continuing the team's  
+  mission of open preservation.         
                                         
   Source: Libretro (Tue, 29 Apr 2025)   
 [100] Index  [304] Prev  [400] Next     
@@ -283,20 +281,20 @@ AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P400  NERD-TEXT 400   12.11.26 15:28 UTC
+P400  NERD-TEXT 400   19.12.26 10:46 UTC
 ========================================
   TOP 10 HACKER NEWS // FRONT PAGE      
 ========================================
-401  Quake 4: Open-Source Engine Out    
-402  AMD: Mike Clark Details Zen 6      
-403  Nvidia: CEO Transition Announced   
-404  Curry On: Software Correctness     
-405  Nvidia: Jensen Huang Steps Down    
-406  LibreAGI: Torrenting Open AI       
-407  Jane Street: LLM Dev Workflow      
-408  Nvidia: Stock Plunge Amid Exit     
-409  Jane Street: Socratic AI Tutor     
-410  Bootvine: Systemd Tree Visualizer  
+401  Anna's Archive: Preservation Push  
+402  P2P: Swarm Reseeds Anna's Archive  
+403  Web Decay: Enshittification Index  
+404  Gemini Helium: Fast AI For Scale   
+405  Anthropic: Rattle Language Debuts  
+406  Meta: Muse Glimmer 1.5 Rollout     
+407  Anthropic: Expanded AI Safeguards  
+408  Rattle: Parser Bugs Found in Code  
+409  Bundestag: IP Retention Passed     
+410  HMRC: Unpatched Server Breach      
                                         
 ----------------------------------------
 [100] Index      [401] Story 1     [999]
@@ -305,219 +303,222 @@ AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P401  NERD-TEXT 401   12.11.26 15:28 UTC
+P401  NERD-TEXT 401   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (1/10)                    
 ========================================
-> HN #1 | moddb.com                     
-  Quake 4: Open-Source Engine Out       
+> HN #1 | murugappan.com                
+  Anna's Archive: Preservation Push     
                                         
-  The openQ4 project brings native      
-  modern OS support to the classic id   
-  Tech 4 shooter. Players gain          
-  widescreen scaling, high-refresh      
-  rates, and full Linux or Steam Deck   
-  compatibility.                        
+  Supporters rally to protect Anna's    
+  Archive amid mounting legal           
+  crackdowns. Advocates stress the      
+  shadow library's vital role in        
+  preserving open access to world       
+  literature and scientific research    
                                         
-  47 pts | 16 comments | moddb.com      
+  1224 pts | 320 comments |             
+  murugappan.com                        
 [100] Index  [400] Prev  [402] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P402  NERD-TEXT 402   12.11.26 15:28 UTC
+P402  NERD-TEXT 402   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (2/10)                    
 ========================================
-> HN #2 | chipsandcheese.com            
-  AMD: Mike Clark Details Zen 6         
+> HN #2 | project-elyx.github.io        
+  P2P: Swarm Reseeds Anna's Archive     
                                         
-  Chief architect Mike Clark unpacks    
-  design philosophies behind the        
-  upcoming microarchitecture, exploring 
-  execution width, cache layouts, and   
-  power scaling for next-generation     
-  silicon.                              
+  A community project coordinates       
+  distributed BitTorrent seeding for    
+  Anna's Archive. Volunteers allocate   
+  local disk space while automation     
+  scripts prioritize critical,          
+  vulnerable catalog torrents.          
                                         
-  39 pts | 0 comments |                 
-  chipsandcheese.com                    
+  1183 pts | 325 comments | project-    
+  elyx.githu                            
 [100] Index  [401] Prev  [403] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P403  NERD-TEXT 403   12.11.26 15:28 UTC
+P403  NERD-TEXT 403   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (3/10)                    
 ========================================
-> HN #3 | nvidianews.nvidia.com         
-  Nvidia: CEO Transition Announced      
+> HN #3 | enshittification.peng.ly      
+  Web Decay: Enshittification Index     
                                         
-  The semiconductor giant confirms an   
-  immediate executive leadership        
-  handover following decades of market- 
-  defining GPU and AI hardware          
-  dominance, triggering massive industry
-  reaction.                             
+  A new index tracks degradation across 
+  158 tech services since 2005. The     
+  monitor records price hikes, feature  
+  removals, and ad creep, documenting   
+  how dominant platforms steadily erode 
+  user value.                           
                                         
-  926 pts | 739 comments |              
-  nvidianews.nvidia.                    
+  817 pts | 487 comments |              
+  enshittification.p                    
 [100] Index  [402] Prev  [404] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P404  NERD-TEXT 404   12.11.26 15:28 UTC
+P404  NERD-TEXT 404   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (4/10)                    
 ========================================
-> HN #4 | pron.github.io                
-  Curry On: Software Correctness        
+> HN #4 | blog.google                   
+  Gemini Helium: Fast AI For Scale      
                                         
-  Ron Pressler examines the mathematical
-  limits and pragmatic realities of     
-  program verification, comparing formal
-  proofs against empirical testing      
-  models across complex distributed     
-  systems.                              
+  Google launched Gemini Helium, a      
+  lightweight model architecture        
+  optimized for high-volume workloads.  
+  The release aims at ultra-low latency 
+  and reduced inference costs for real- 
+  time production tasks.                
                                         
-  208 pts | 90 comments | pron.github.io
+  706 pts | 578 comments | blog.google  
 [100] Index  [403] Prev  [405] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P405  NERD-TEXT 405   12.11.26 15:28 UTC
+P405  NERD-TEXT 405   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (5/10)                    
 ========================================
-> HN #5 | reuters.com                   
-  Nvidia: Jensen Huang Steps Down       
+> HN #5 | github.com                    
+  Anthropic: Rattle Language Debuts     
                                         
-  Jensen Huang has abruptly vacated his 
-  chief executive role at the chipmaker.
-  The immediate departure shocks global 
-  tech markets, prompting swift         
-  succession planning across the board. 
+  Anthropic published Rattle, a new     
+  programming language featuring a Rust-
+  inspired syntax. Designed for high    
+  reliability, the project emphasizes a 
+  formally verified parser to guarantee 
+  secure parsing.                       
                                         
-  282 pts | 148 comments | reuters.com  
+  675 pts | 389 comments | github.com   
 [100] Index  [404] Prev  [406] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P406  NERD-TEXT 406   12.11.26 15:28 UTC
+P406  NERD-TEXT 406   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (6/10)                    
 ========================================
-> HN #6 | libreagi.com                  
-  LibreAGI: Torrenting Open AI          
+> HN #6 | dev.meta.ai                   
+  Meta: Muse Glimmer 1.5 Rollout        
                                         
-  A decentralized BitTorrent tracker    
-  preserves vulnerable open-source      
-  artificial intelligence weights,      
-  ensuring research community access    
-  even if centralized host platforms    
-  delete them.                          
+  Meta announced Muse Glimmer 1.5,      
+  updating its generative model line for
+  developers and enterprises. The       
+  release refines multimodal processing 
+  performance and improves reasoning    
+  across complex tasks.                 
                                         
-  23 pts | 10 comments | libreagi.com   
+  553 pts | 173 comments | dev.meta.ai  
 [100] Index  [405] Prev  [407] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P407  NERD-TEXT 407   12.11.26 15:28 UTC
+P407  NERD-TEXT 407   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (7/10)                    
 ========================================
-> HN #7 | blog.janestreet.com           
-  Jane Street: LLM Dev Workflow         
+> HN #7 | anthropic.com                 
+  Anthropic: Expanded AI Safeguards     
                                         
-  The quantitative trading firm outlines
-  how engineering teams integrate large 
-  language models into internal         
-  development pipelines without         
-  sacrificing rigorous OCaml correctness
-  standards.                            
+  Anthropic updated its safety policies 
+  and internal governance to contain    
+  frontier model risks. The framework   
+  introduces stricter testing protocols 
+  and deployment barriers for advanced  
+  AI systems.                           
                                         
-  40 pts | 19 comments |                
-  blog.janestreet.co                    
+  533 pts | 561 comments | anthropic.com
 [100] Index  [406] Prev  [408] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P408  NERD-TEXT 408   12.11.26 15:28 UTC
+P408  NERD-TEXT 408   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (8/10)                    
 ========================================
-> HN #8 | bbc.co.uk                     
-  Nvidia: Stock Plunge Amid Exit        
+> HN #8 | modulovalue.com               
+  Rattle: Parser Bugs Found in Code     
                                         
-  Shares tumble sharply following the   
-  sudden resignation of the firm's      
-  founding executive, as controversy and
-  national security allegations ignite  
-  intense scrutiny across global        
-  financial markets.                    
+  A security researcher found three     
+  syntactic bugs in Anthropic's Rattle  
+  language. Despite marketing its parser
+  as formally verified, edge-case       
+  grammar oversights bypassed           
+  verification guarantees.              
                                         
-  140 pts | 73 comments | bbc.co.uk     
+  479 pts | 115 comments |              
+  modulovalue.com                       
 [100] Index  [407] Prev  [409] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P409  NERD-TEXT 409   12.11.26 15:28 UTC
+P409  NERD-TEXT 409   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (9/10)                    
 ========================================
-> HN #9 | github.com                    
-  Jane Street: Socratic AI Tutor        
+> HN #9 | bundestag.de                  
+  Bundestag: IP Retention Passed        
                                         
-  An open agent specification guides    
-  autonomous models to teach complex    
-  concepts via targeted questioning,    
-  fostering deep conceptual             
-  understanding rather than merely      
-  emitting direct answers.              
+  The German Bundestag voted to         
+  introduce mandatory IP address        
+  retention for internet service        
+  providers. Lawmakers approved the     
+  measure to aid criminal investigations
+  despite strict privacy concerns.      
                                         
-  489 pts | 112 comments | github.com   
+  470 pts | 368 comments | bundestag.de 
 [100] Index  [408] Prev  [410] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P410  NERD-TEXT 410   12.11.26 15:28 UTC
+P410  NERD-TEXT 410   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (10/10)                   
 ========================================
-> HN #10 | codeberg.org                 
-  Bootvine: Systemd Tree Visualizer     
+> HN #10 | therecord.media              
+  HMRC: Unpatched Server Breach         
                                         
-  A Linux boot visualization utility    
-  renders active systemd services as an 
-  evolving organic vine, transforming   
-  cryptic startup diagnostics into an   
-  intuitive, real-time graphical process
-  tree.                                 
+  UK tax agency HMRC suffered a cyber   
+  intrusion after knowingly leaving a   
+  six-year-old server vulnerability     
+  unpatched. Officials failed to        
+  mitigate the critical flaw prior to   
+  malicious exploitation.               
                                         
-  234 pts | 93 comments | codeberg.org  
+  468 pts | 89 comments |               
+  therecord.media                       
 [100] Index  [409] Prev  [999] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
 ========================================
 100:IDX  200:SEC  300:RETRO  400:HN     
 
-P999  NERD-TEXT 999   12.11.26 15:28 UTC
+P999  NERD-TEXT 999   19.12.26 10:46 UTC
 ========================================
 ABOUT NERD-TEXT // ARCHITECTURE         
 ========================================
@@ -531,7 +532,7 @@ TERMINAL / CURL ACCESS:
   $ curl <host>/100.txt                 
   $ curl <host>/all.txt                 
                                         
-Last build: 12.11.26 15:28 UTC          
+Last build: 19.12.26 10:46 UTC          
 [100] Index   [200] Sec   [400] HN      
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

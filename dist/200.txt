@@ -1,22 +1,22 @@
-P200  NERD-TEXT 200   12.11.26 15:28 UTC
+P200  NERD-TEXT 200   19.12.26 10:46 UTC
 ========================================
 CISA KEV & LINUX SECURITY (DSA/USN)     
 ========================================
-201  Outlook: Network Spoofing Flaw     
-     CISA added a zero-interaction flaw 
-     to its Known Exploited...          
-202  Webtop: Media Transcoder Flaw      
-     A resource transfer vulnerability  
-     enables authenticated users to...  
-203  BroadWorks: XXE Data Leak Bug      
-     An unauthenticated remote XXE flaw 
-     exposes sensitive server...        
-204  Debian: Apache2 Security Update    
-     Debian issued DSA 6620-1 to resolve
-     multiple security...               
-205  Ubuntu: Yodl Buffer Over-Read      
-     Canonical patched a buffer over-   
-     read vulnerability in Yodl...      
+201  Acronis Plugin: Auth Bypass LPE    
+     Flawed authorization inside the    
+     system log collection module...    
+202  Acronis Plugin: Command Injection  
+     An OS command injection bug in the 
+     Acronis Backup extension for...    
+203  Mitel MiCollab: Unauth RCE Flaw    
+     Insufficient input validation lets 
+     unauthenticated remote attackers...
+204  Debian: Dropbear Security Update   
+     Debian issued DSA-6722-1 to address
+     security flaws discovered in the...
+205  Ubuntu: Curl Netrc Auth Leak Fix   
+     Canonical patched a curl credential
+     leak where passwords stored in...  
 [100] Index      [201] Details     [300]
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

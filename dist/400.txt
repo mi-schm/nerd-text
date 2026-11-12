@@ -1,17 +1,17 @@
-P400  NERD-TEXT 400   12.11.26 15:28 UTC
+P400  NERD-TEXT 400   19.12.26 10:46 UTC
 ========================================
   TOP 10 HACKER NEWS // FRONT PAGE      
 ========================================
-401  Quake 4: Open-Source Engine Out    
-402  AMD: Mike Clark Details Zen 6      
-403  Nvidia: CEO Transition Announced   
-404  Curry On: Software Correctness     
-405  Nvidia: Jensen Huang Steps Down    
-406  LibreAGI: Torrenting Open AI       
-407  Jane Street: LLM Dev Workflow      
-408  Nvidia: Stock Plunge Amid Exit     
-409  Jane Street: Socratic AI Tutor     
-410  Bootvine: Systemd Tree Visualizer  
+401  Anna's Archive: Preservation Push  
+402  P2P: Swarm Reseeds Anna's Archive  
+403  Web Decay: Enshittification Index  
+404  Gemini Helium: Fast AI For Scale   
+405  Anthropic: Rattle Language Debuts  
+406  Meta: Muse Glimmer 1.5 Rollout     
+407  Anthropic: Expanded AI Safeguards  
+408  Rattle: Parser Bugs Found in Code  
+409  Bundestag: IP Retention Passed     
+410  HMRC: Unpatched Server Breach      
                                         
 ----------------------------------------
 [100] Index      [401] Story 1     [999]

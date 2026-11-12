@@ -1,18 +1,19 @@
-P408  NERD-TEXT 408   12.11.26 15:28 UTC
+P408  NERD-TEXT 408   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (8/10)                    
 ========================================
-> HN #8 | bbc.co.uk                     
-  Nvidia: Stock Plunge Amid Exit        
+> HN #8 | modulovalue.com               
+  Rattle: Parser Bugs Found in Code     
                                         
-  Shares tumble sharply following the   
-  sudden resignation of the firm's      
-  founding executive, as controversy and
-  national security allegations ignite  
-  intense scrutiny across global        
-  financial markets.                    
+  A security researcher found three     
+  syntactic bugs in Anthropic's Rattle  
+  language. Despite marketing its parser
+  as formally verified, edge-case       
+  grammar oversights bypassed           
+  verification guarantees.              
                                         
-  140 pts | 73 comments | bbc.co.uk     
+  479 pts | 115 comments |              
+  modulovalue.com                       
 [100] Index  [407] Prev  [409] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

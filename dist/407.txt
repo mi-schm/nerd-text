@@ -1,19 +1,18 @@
-P407  NERD-TEXT 407   12.11.26 15:28 UTC
+P407  NERD-TEXT 407   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (7/10)                    
 ========================================
-> HN #7 | blog.janestreet.com           
-  Jane Street: LLM Dev Workflow         
+> HN #7 | anthropic.com                 
+  Anthropic: Expanded AI Safeguards     
                                         
-  The quantitative trading firm outlines
-  how engineering teams integrate large 
-  language models into internal         
-  development pipelines without         
-  sacrificing rigorous OCaml correctness
-  standards.                            
+  Anthropic updated its safety policies 
+  and internal governance to contain    
+  frontier model risks. The framework   
+  introduces stricter testing protocols 
+  and deployment barriers for advanced  
+  AI systems.                           
                                         
-  40 pts | 19 comments |                
-  blog.janestreet.co                    
+  533 pts | 561 comments | anthropic.com
 [100] Index  [406] Prev  [408] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

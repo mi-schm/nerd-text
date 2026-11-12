@@ -1,18 +1,19 @@
-P401  NERD-TEXT 401   12.11.26 15:28 UTC
+P401  NERD-TEXT 401   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (1/10)                    
 ========================================
-> HN #1 | moddb.com                     
-  Quake 4: Open-Source Engine Out       
+> HN #1 | murugappan.com                
+  Anna's Archive: Preservation Push     
                                         
-  The openQ4 project brings native      
-  modern OS support to the classic id   
-  Tech 4 shooter. Players gain          
-  widescreen scaling, high-refresh      
-  rates, and full Linux or Steam Deck   
-  compatibility.                        
+  Supporters rally to protect Anna's    
+  Archive amid mounting legal           
+  crackdowns. Advocates stress the      
+  shadow library's vital role in        
+  preserving open access to world       
+  literature and scientific research    
                                         
-  47 pts | 16 comments | moddb.com      
+  1224 pts | 320 comments |             
+  murugappan.com                        
 [100] Index  [400] Prev  [402] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

@@ -1,19 +1,19 @@
-P403  NERD-TEXT 403   12.11.26 15:28 UTC
+P403  NERD-TEXT 403   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (3/10)                    
 ========================================
-> HN #3 | nvidianews.nvidia.com         
-  Nvidia: CEO Transition Announced      
+> HN #3 | enshittification.peng.ly      
+  Web Decay: Enshittification Index     
                                         
-  The semiconductor giant confirms an   
-  immediate executive leadership        
-  handover following decades of market- 
-  defining GPU and AI hardware          
-  dominance, triggering massive industry
-  reaction.                             
+  A new index tracks degradation across 
+  158 tech services since 2005. The     
+  monitor records price hikes, feature  
+  removals, and ad creep, documenting   
+  how dominant platforms steadily erode 
+  user value.                           
                                         
-  926 pts | 739 comments |              
-  nvidianews.nvidia.                    
+  817 pts | 487 comments |              
+  enshittification.p                    
 [100] Index  [402] Prev  [404] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

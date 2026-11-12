@@ -1,18 +1,18 @@
-P409  NERD-TEXT 409   12.11.26 15:28 UTC
+P409  NERD-TEXT 409   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (9/10)                    
 ========================================
-> HN #9 | github.com                    
-  Jane Street: Socratic AI Tutor        
+> HN #9 | bundestag.de                  
+  Bundestag: IP Retention Passed        
                                         
-  An open agent specification guides    
-  autonomous models to teach complex    
-  concepts via targeted questioning,    
-  fostering deep conceptual             
-  understanding rather than merely      
-  emitting direct answers.              
+  The German Bundestag voted to         
+  introduce mandatory IP address        
+  retention for internet service        
+  providers. Lawmakers approved the     
+  measure to aid criminal investigations
+  despite strict privacy concerns.      
                                         
-  489 pts | 112 comments | github.com   
+  470 pts | 368 comments | bundestag.de 
 [100] Index  [408] Prev  [410] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

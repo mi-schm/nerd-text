@@ -1,18 +1,18 @@
-P204  NERD-TEXT 204   12.11.26 15:28 UTC
+P204  NERD-TEXT 204   19.12.26 10:46 UTC
 ========================================
 SECURITY ADVISORY (4/5)                 
 ========================================
 > DEBIAN DSA                            
-  Debian: Apache2 Security Update       
+  Debian: Dropbear Security Update      
                                         
-  Debian issued DSA 6620-1 to resolve   
-  multiple security vulnerabilities     
-  within the Apache2 HTTP server suite. 
-  Administrators are urged to upgrade   
-  packages immediately to protect       
-  production servers.                   
+  Debian issued DSA-6722-1 to address   
+  security flaws discovered in the      
+  Dropbear lightweight SSH server and   
+  client suite. Administrators running  
+  Debian systems should apply package   
+  updates immediately.                  
                                         
-  Source: Debian DSA (2026-11-12)       
+  Source: Debian DSA (2026-12-17)       
 [100] Index  [203] Prev  [205] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

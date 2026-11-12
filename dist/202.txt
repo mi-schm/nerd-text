@@ -1,19 +1,19 @@
-P202  NERD-TEXT 202   12.11.26 15:28 UTC
+P202  NERD-TEXT 202   19.12.26 10:46 UTC
 ========================================
 SECURITY ADVISORY (2/5)                 
 ========================================
-> CVE-2026-111793                       
-  Webtop: Media Transcoder Flaw         
+> CVE-2026-152079                       
+  Acronis Plugin: Command Injection     
                                         
-  A resource transfer vulnerability     
-  enables authenticated users to convert
-  unauthorized documents and breach     
-  boundaries. CISA flags active         
-  exploitation, ordering federal patches
-  within two weeks.                     
+  An OS command injection bug in the    
+  Acronis Backup extension for cPanel   
+  and WHM enables local attackers to    
+  execute arbitrary system code with    
+  root access. Added to CISA KEV with   
+  urgent patching due.                  
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-18 | Due:   
+  2027-01-01                            
 [100] Index  [201] Prev  [203] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

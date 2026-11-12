@@ -1,22 +1,22 @@
-P300  NERD-TEXT 300   12.11.26 15:28 UTC
+P300  NERD-TEXT 300   19.12.26 10:46 UTC
 ========================================
 RETRO GAMING, HANDHELDS & ROMHACKS      
 ========================================
-301  id Software: Ex-Devs Form Studio   
-     Veteran developers laid off by     
-     Microsoft have banded together...  
-302  Gunpei Yokoi: Legacy Reassessed    
-     Colleagues revisit the lateral     
-     thinking philosophy of the late... 
-303  PS2 Slim: M.2 SATA SSD Mod Debuts  
-     The M2 Slim hardware modification  
-     enables internal M.2 SATA...       
-304  RetroRGB: Weekly Roundup #539 Out  
-     Issue 539 recaps current CRT       
-     calibrations, scaler firmware...   
-305  RetroArch: Version 1.21.0 Launched 
-     The modular multi-system frontend  
-     rolls out its latest maintenance...
+301  Genesis: Phantom Gear Spotlight    
+     Our Random Game Saturday feature   
+     breaks tradition to showcase...    
+302  Rare: Tim Stamper Teases Rarities  
+     Rare co-founder Tim Stamper has    
+     teased the upcoming episode of...  
+303  Firmware: ArchGX For TurboGrafx    
+     ArchGX is open-source firmware for 
+     Hyperkin PC Engine hardware. It... 
+304  Hardware: Fightbox R10 Rotary      
+     Fightbox has expanded its USB      
+     arcade controller lineup by...     
+305  Emulation: RetroArch 1.21.0 Out    
+     RetroArch 1.21.0 is officially     
+     available across supported...      
 [100] Index      [301] Details     [400]
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

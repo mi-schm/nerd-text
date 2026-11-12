@@ -1,19 +1,19 @@
-P201  NERD-TEXT 201   12.11.26 15:28 UTC
+P201  NERD-TEXT 201   19.12.26 10:46 UTC
 ========================================
 SECURITY ADVISORY (1/5)                 
 ========================================
-> CVE-2026-124194                       
-  Outlook: Network Spoofing Flaw        
+> CVE-2026-152070                       
+  Acronis Plugin: Auth Bypass LPE       
                                         
-  CISA added a zero-interaction flaw to 
-  its Known Exploited Vulnerabilities   
-  catalog. Remote unauthenticated       
-  attackers can spoof network actions to
-  compromise target systems without user
-  prompts.                              
+  Flawed authorization inside the system
+  log collection module allows local    
+  users to elevate privileges on cPanel 
+  and WHM servers. CISA has added the   
+  vulnerability to its Known Exploited  
+  catalog.                              
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-18 | Due:   
+  2027-01-01                            
 [100] Index  [200] Prev  [202] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

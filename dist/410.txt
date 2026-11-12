@@ -1,18 +1,19 @@
-P410  NERD-TEXT 410   12.11.26 15:28 UTC
+P410  NERD-TEXT 410   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (10/10)                   
 ========================================
-> HN #10 | codeberg.org                 
-  Bootvine: Systemd Tree Visualizer     
+> HN #10 | therecord.media              
+  HMRC: Unpatched Server Breach         
                                         
-  A Linux boot visualization utility    
-  renders active systemd services as an 
-  evolving organic vine, transforming   
-  cryptic startup diagnostics into an   
-  intuitive, real-time graphical process
-  tree.                                 
+  UK tax agency HMRC suffered a cyber   
+  intrusion after knowingly leaving a   
+  six-year-old server vulnerability     
+  unpatched. Officials failed to        
+  mitigate the critical flaw prior to   
+  malicious exploitation.               
                                         
-  234 pts | 93 comments | codeberg.org  
+  468 pts | 89 comments |               
+  therecord.media                       
 [100] Index  [409] Prev  [999] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

@@ -1,17 +1,18 @@
-P405  NERD-TEXT 405   12.11.26 15:28 UTC
+P405  NERD-TEXT 405   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (5/10)                    
 ========================================
-> HN #5 | reuters.com                   
-  Nvidia: Jensen Huang Steps Down       
+> HN #5 | github.com                    
+  Anthropic: Rattle Language Debuts     
                                         
-  Jensen Huang has abruptly vacated his 
-  chief executive role at the chipmaker.
-  The immediate departure shocks global 
-  tech markets, prompting swift         
-  succession planning across the board. 
+  Anthropic published Rattle, a new     
+  programming language featuring a Rust-
+  inspired syntax. Designed for high    
+  reliability, the project emphasizes a 
+  formally verified parser to guarantee 
+  secure parsing.                       
                                         
-  282 pts | 148 comments | reuters.com  
+  675 pts | 389 comments | github.com   
 [100] Index  [404] Prev  [406] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

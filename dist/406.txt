@@ -1,18 +1,18 @@
-P406  NERD-TEXT 406   12.11.26 15:28 UTC
+P406  NERD-TEXT 406   19.12.26 10:46 UTC
 ========================================
   HACKER NEWS (6/10)                    
 ========================================
-> HN #6 | libreagi.com                  
-  LibreAGI: Torrenting Open AI          
+> HN #6 | dev.meta.ai                   
+  Meta: Muse Glimmer 1.5 Rollout        
                                         
-  A decentralized BitTorrent tracker    
-  preserves vulnerable open-source      
-  artificial intelligence weights,      
-  ensuring research community access    
-  even if centralized host platforms    
-  delete them.                          
+  Meta announced Muse Glimmer 1.5,      
+  updating its generative model line for
+  developers and enterprises. The       
+  release refines multimodal processing 
+  performance and improves reasoning    
+  across complex tasks.                 
                                         
-  23 pts | 10 comments | libreagi.com   
+  553 pts | 173 comments | dev.meta.ai  
 [100] Index  [405] Prev  [407] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
