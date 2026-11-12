@@ -1,18 +1,17 @@
-P301  NERD-TEXT 301   12.11.26 15:28 UTC
+P301  NERD-TEXT 301   01.01.27 13:39 UTC
 ========================================
 RETRO LOG (1/5)                         
 ========================================
 > TIMEEXT                               
-  id Software: Ex-Devs Form Studio      
+  Donut Dodo: 80s Arcade Revival        
                                         
-  Veteran developers laid off by        
-  Microsoft have banded together to     
-  found an independent game studio,     
-  aiming to preserve their classic      
-  shooter craft outside corporate       
-  ownership.                            
+  The modern platformer channels classic
+  single-screen arcade gems like Donkey 
+  Kong. Tight pixel-perfect movement and
+  authentic chiptune audio make it a    
+  standout contemporary retro title.    
                                         
-  Source: TimeExt (Thu, 12 Nov 2026)    
+  Source: TimeExt (Fri, 01 Jan 2027)    
 [100] Index  [300] Prev  [302] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

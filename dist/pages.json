@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-12T15:28:39.581288+00:00",
+  "generated_utc": "2027-01-01T13:39:06.984865+00:00",
   "pages": {
     "100": {
       "title": "INDEX",
@@ -21,12 +21,12 @@
         {
           "t": "link",
           "p": "201",
-          "s": "201  Outlook: Network Spoofing Flaw"
+          "s": "201  HaloPSA: Critical Auth Bypass"
         },
         {
           "t": "link",
           "p": "202",
-          "s": "202  Webtop: Media Transcoder Flaw"
+          "s": "202  Trellix HX: Remote Auth Bypass"
         },
         {
           "t": "blank",
@@ -39,12 +39,12 @@
         {
           "t": "link",
           "p": "301",
-          "s": "301  id Software: Ex-Devs Form Studio"
+          "s": "301  Donut Dodo: 80s Arcade Revival"
         },
         {
           "t": "link",
           "p": "302",
-          "s": "302  Gunpei Yokoi: Legacy Reassessed"
+          "s": "302  Retro Print: 1990s Mag History"
         },
         {
           "t": "blank",
@@ -57,17 +57,17 @@
         {
           "t": "link",
           "p": "401",
-          "s": "401  Quake 4: Open-Source Engine Out"
+          "s": "401  ChatGPT Desktop: Local Code Sent"
         },
         {
           "t": "link",
           "p": "402",
-          "s": "402  AMD: Mike Clark Details Zen 6"
+          "s": "402  xAI: Grok 5 Model Released"
         },
         {
           "t": "link",
           "p": "403",
-          "s": "403  Nvidia: CEO Transition Announced"
+          "s": "403  River-1: 2.66T Open Foundation"
         },
         {
           "t": "sep",
@@ -99,67 +99,67 @@
         {
           "t": "link",
           "p": "201",
-          "s": "201  Outlook: Network Spoofing Flaw"
+          "s": "201  HaloPSA: Critical Auth Bypass"
         },
         {
           "t": "body",
-          "s": "     CISA added a zero-interaction flaw"
+          "s": "     Flaw in the /api/Tickets endpoint"
         },
         {
           "t": "body",
-          "s": "     to its Known Exploited..."
+          "s": "     lets unauthenticated attackers..."
         },
         {
           "t": "link",
           "p": "202",
-          "s": "202  Webtop: Media Transcoder Flaw"
+          "s": "202  Trellix HX: Remote Auth Bypass"
         },
         {
           "t": "body",
-          "s": "     A resource transfer vulnerability"
+          "s": "     Unauthenticated network attackers"
         },
         {
           "t": "body",
-          "s": "     enables authenticated users to..."
+          "s": "     can send crafted requests to..."
         },
         {
           "t": "link",
           "p": "203",
-          "s": "203  BroadWorks: XXE Data Leak Bug"
+          "s": "203  vCenter: Command Injection Flaw"
         },
         {
           "t": "body",
-          "s": "     An unauthenticated remote XXE flaw"
+          "s": "     An issue in the sendmail workflow"
         },
         {
           "t": "body",
-          "s": "     exposes sensitive server..."
+          "s": "     allows authenticated admins to..."
         },
         {
           "t": "link",
           "p": "204",
-          "s": "204  Debian: Apache2 Security Update"
+          "s": "204  Debian: Linux Kernel Fixes Issued"
         },
         {
           "t": "body",
-          "s": "     Debian issued DSA 6620-1 to resolve"
+          "s": "     Debian security advisory DSA-6743-1"
         },
         {
           "t": "body",
-          "s": "     multiple security..."
+          "s": "     rolls out critical patches..."
         },
         {
           "t": "link",
           "p": "205",
-          "s": "205  Ubuntu: Yodl Buffer Over-Read"
+          "s": "205  Ubuntu: Chelsio Driver UAF Flaw"
         },
         {
           "t": "body",
-          "s": "     Canonical patched a buffer over-"
+          "s": "     A race condition during device"
         },
         {
           "t": "body",
-          "s": "     read vulnerability in Yodl..."
+          "s": "     removal in Chelsio T4/T5/T6..."
         },
         {
           "t": "nav",
@@ -168,7 +168,7 @@
       ]
     },
     "201": {
-      "title": "CVE-2026-124",
+      "title": "CVE-2026-160",
       "next": "202",
       "prev": "200",
       "lines": [
@@ -182,11 +182,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> CVE-2026-124194"
+          "s": "> CVE-2026-160777"
         },
         {
           "t": "sec_cyan",
-          "s": "  Outlook: Network Spoofing Flaw"
+          "s": "  HaloPSA: Critical Auth Bypass"
         },
         {
           "t": "blank",
@@ -194,27 +194,27 @@
         },
         {
           "t": "body",
-          "s": "  CISA added a zero-interaction flaw to"
+          "s": "  Flaw in the /api/Tickets endpoint lets"
         },
         {
           "t": "body",
-          "s": "  its Known Exploited Vulnerabilities"
+          "s": "  unauthenticated attackers access"
         },
         {
           "t": "body",
-          "s": "  catalog. Remote unauthenticated"
+          "s": "  trusted import channels remotely. CISA"
         },
         {
           "t": "body",
-          "s": "  attackers can spoof network actions to"
+          "s": "  added the bug to its KEV catalog,"
         },
         {
           "t": "body",
-          "s": "  compromise target systems without user"
+          "s": "  mandating remediation to prevent"
         },
         {
           "t": "body",
-          "s": "  prompts."
+          "s": "  tenant compromise."
         },
         {
           "t": "blank",
@@ -222,11 +222,11 @@
         },
         {
           "t": "warn_red",
-          "s": "  CISA KEV | Added: 2026-11-10 | Due:"
+          "s": "  CISA KEV | Added: 2026-12-31 | Due:"
         },
         {
           "t": "warn_red",
-          "s": "  2026-11-24"
+          "s": "  2027-01-03"
         },
         {
           "t": "nav",
@@ -235,7 +235,7 @@
       ]
     },
     "202": {
-      "title": "CVE-2026-111",
+      "title": "CVE-2026-107",
       "next": "203",
       "prev": "201",
       "lines": [
@@ -249,11 +249,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> CVE-2026-111793"
+          "s": "> CVE-2026-107105"
         },
         {
           "t": "sec_cyan",
-          "s": "  Webtop: Media Transcoder Flaw"
+          "s": "  Trellix HX: Remote Auth Bypass"
         },
         {
           "t": "blank",
@@ -261,27 +261,27 @@
         },
         {
           "t": "body",
-          "s": "  A resource transfer vulnerability"
+          "s": "  Unauthenticated network attackers can"
         },
         {
           "t": "body",
-          "s": "  enables authenticated users to convert"
+          "s": "  send crafted requests to bypass"
         },
         {
           "t": "body",
-          "s": "  unauthorized documents and breach"
+          "s": "  appliance controls on Trellix HX"
         },
         {
           "t": "body",
-          "s": "  boundaries. CISA flags active"
+          "s": "  Consoles. CISA added the flaw to KEV,"
         },
         {
           "t": "body",
-          "s": "  exploitation, ordering federal patches"
+          "s": "  warning of active exploitation and"
         },
         {
           "t": "body",
-          "s": "  within two weeks."
+          "s": "  mandate deadlines."
         },
         {
           "t": "blank",
@@ -289,11 +289,11 @@
         },
         {
           "t": "warn_red",
-          "s": "  CISA KEV | Added: 2026-11-10 | Due:"
+          "s": "  CISA KEV | Added: 2026-12-30 | Due:"
         },
         {
           "t": "warn_red",
-          "s": "  2026-11-24"
+          "s": "  2027-01-02"
         },
         {
           "t": "nav",
@@ -302,7 +302,7 @@
       ]
     },
     "203": {
-      "title": "CVE-2026-203",
+      "title": "CVE-2026-149",
       "next": "204",
       "prev": "202",
       "lines": [
@@ -316,11 +316,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> CVE-2026-20320"
+          "s": "> CVE-2026-149566"
         },
         {
           "t": "sec_cyan",
-          "s": "  BroadWorks: XXE Data Leak Bug"
+          "s": "  vCenter: Command Injection Flaw"
         },
         {
           "t": "blank",
@@ -328,27 +328,27 @@
         },
         {
           "t": "body",
-          "s": "  An unauthenticated remote XXE flaw"
+          "s": "  An issue in the sendmail workflow"
         },
         {
           "t": "body",
-          "s": "  exposes sensitive server configuration"
+          "s": "  allows authenticated admins to execute"
         },
         {
           "t": "body",
-          "s": "  files on Cisco BroadWorks. CISA"
+          "s": "  arbitrary code on the underlying"
         },
         {
           "t": "body",
-          "s": "  confirmed active exploitation,"
+          "s": "  operating system. CISA added the flaw"
         },
         {
           "t": "body",
-          "s": "  mandating remediation across federal"
+          "s": "  to KEV to enforce immediate enterprise"
         },
         {
           "t": "body",
-          "s": "  systems by Nov 24."
+          "s": "  containment."
         },
         {
           "t": "blank",
@@ -356,11 +356,11 @@
         },
         {
           "t": "warn_red",
-          "s": "  CISA KEV | Added: 2026-11-10 | Due:"
+          "s": "  CISA KEV | Added: 2026-12-30 | Due:"
         },
         {
           "t": "warn_red",
-          "s": "  2026-11-24"
+          "s": "  2027-01-02"
         },
         {
           "t": "nav",
@@ -387,7 +387,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  Debian: Apache2 Security Update"
+          "s": "  Debian: Linux Kernel Fixes Issued"
         },
         {
           "t": "blank",
@@ -395,27 +395,27 @@
         },
         {
           "t": "body",
-          "s": "  Debian issued DSA 6620-1 to resolve"
+          "s": "  Debian security advisory DSA-6743-1"
         },
         {
           "t": "body",
-          "s": "  multiple security vulnerabilities"
+          "s": "  rolls out critical patches addressing"
         },
         {
           "t": "body",
-          "s": "  within the Apache2 HTTP server suite."
+          "s": "  multiple security flaws across the"
         },
         {
           "t": "body",
-          "s": "  Administrators are urged to upgrade"
+          "s": "  Linux kernel. System administrators"
         },
         {
           "t": "body",
-          "s": "  packages immediately to protect"
+          "s": "  should upgrade base packages and"
         },
         {
           "t": "body",
-          "s": "  production servers."
+          "s": "  reboot immediately."
         },
         {
           "t": "blank",
@@ -423,7 +423,7 @@
         },
         {
           "t": "warn_red",
-          "s": "  Source: Debian DSA (2026-11-12)"
+          "s": "  Source: Debian DSA (2027-01-01)"
         },
         {
           "t": "nav",
@@ -450,7 +450,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  Ubuntu: Yodl Buffer Over-Read"
+          "s": "  Ubuntu: Chelsio Driver UAF Flaw"
         },
         {
           "t": "blank",
@@ -458,27 +458,27 @@
         },
         {
           "t": "body",
-          "s": "  Canonical patched a buffer over-read"
+          "s": "  A race condition during device removal"
         },
         {
           "t": "body",
-          "s": "  vulnerability in Yodl. Specially"
+          "s": "  in Chelsio T4/T5/T6 network drivers"
         },
         {
           "t": "body",
-          "s": "  crafted input could cause the document"
+          "s": "  triggers use-after-free flaws. Local"
         },
         {
           "t": "body",
-          "s": "  pre-parser to crash, triggering"
+          "s": "  attackers could exploit this to crash"
         },
         {
           "t": "body",
-          "s": "  denial-of-service conditions on"
+          "s": "  system kernels or execute code with"
         },
         {
           "t": "body",
-          "s": "  impacted Ubuntu hosts."
+          "s": "  root rights."
         },
         {
           "t": "blank",
@@ -486,7 +486,7 @@
         },
         {
           "t": "warn_red",
-          "s": "  Source: Ubuntu USN (Wed, 11 Nov 2026)"
+          "s": "  Source: Ubuntu USN (Thu, 31 Dec 2026)"
         },
         {
           "t": "nav",
@@ -510,67 +510,67 @@
         {
           "t": "link",
           "p": "301",
-          "s": "301  id Software: Ex-Devs Form Studio"
+          "s": "301  Donut Dodo: 80s Arcade Revival"
         },
         {
           "t": "body",
-          "s": "     Veteran developers laid off by"
+          "s": "     The modern platformer channels"
         },
         {
           "t": "body",
-          "s": "     Microsoft have banded together..."
+          "s": "     classic single-screen arcade..."
         },
         {
           "t": "link",
           "p": "302",
-          "s": "302  Gunpei Yokoi: Legacy Reassessed"
+          "s": "302  Retro Print: 1990s Mag History"
         },
         {
           "t": "body",
-          "s": "     Colleagues revisit the lateral"
+          "s": "     A retrospective look charts the"
         },
         {
           "t": "body",
-          "s": "     thinking philosophy of the late..."
+          "s": "     chaotic golden age of UK games..."
         },
         {
           "t": "link",
           "p": "303",
-          "s": "303  PS2 Slim: M.2 SATA SSD Mod Debuts"
+          "s": "303  OG Xbox: Homebrew HD Upscaler Out"
         },
         {
           "t": "body",
-          "s": "     The M2 Slim hardware modification"
+          "s": "     Developer CrunchBite launches new"
         },
         {
           "t": "body",
-          "s": "     enables internal M.2 SATA..."
+          "s": "     soft-mod tool bringing direct..."
         },
         {
           "t": "link",
           "p": "304",
-          "s": "304  RetroRGB: Weekly Roundup #539 Out"
+          "s": "304  Retro Gear: 2026 Hardware Review"
         },
         {
           "t": "body",
-          "s": "     Issue 539 recaps current CRT"
+          "s": "     Annual hardware durability analysis"
         },
         {
           "t": "body",
-          "s": "     calibrations, scaler firmware..."
+          "s": "     tracks long-term performance..."
         },
         {
           "t": "link",
           "p": "305",
-          "s": "305  RetroArch: Version 1.21.0 Launched"
+          "s": "305  RetroArch: Version 1.21.0 Drops"
         },
         {
           "t": "body",
-          "s": "     The modular multi-system frontend"
+          "s": "     Libretro rolls out its latest core"
         },
         {
           "t": "body",
-          "s": "     rolls out its latest maintenance..."
+          "s": "     frontend update featuring system..."
         },
         {
           "t": "nav",
@@ -597,7 +597,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  id Software: Ex-Devs Form Studio"
+          "s": "  Donut Dodo: 80s Arcade Revival"
         },
         {
           "t": "blank",
@@ -605,27 +605,23 @@
         },
         {
           "t": "body",
-          "s": "  Veteran developers laid off by"
+          "s": "  The modern platformer channels classic"
         },
         {
           "t": "body",
-          "s": "  Microsoft have banded together to"
+          "s": "  single-screen arcade gems like Donkey"
         },
         {
           "t": "body",
-          "s": "  found an independent game studio,"
+          "s": "  Kong. Tight pixel-perfect movement and"
         },
         {
           "t": "body",
-          "s": "  aiming to preserve their classic"
+          "s": "  authentic chiptune audio make it a"
         },
         {
           "t": "body",
-          "s": "  shooter craft outside corporate"
-        },
-        {
-          "t": "body",
-          "s": "  ownership."
+          "s": "  standout contemporary retro title."
         },
         {
           "t": "blank",
@@ -633,7 +629,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  Source: TimeExt (Thu, 12 Nov 2026)"
+          "s": "  Source: TimeExt (Fri, 01 Jan 2027)"
         },
         {
           "t": "nav",
@@ -660,7 +656,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  Gunpei Yokoi: Legacy Reassessed"
+          "s": "  Retro Print: 1990s Mag History"
         },
         {
           "t": "blank",
@@ -668,27 +664,27 @@
         },
         {
           "t": "body",
-          "s": "  Colleagues revisit the lateral"
+          "s": "  A retrospective look charts the"
         },
         {
           "t": "body",
-          "s": "  thinking philosophy of the late Game"
+          "s": "  chaotic golden age of UK games"
         },
         {
           "t": "body",
-          "s": "  Boy inventor and Game & Watch pioneer,"
+          "s": "  journalism during the 1990s console"
         },
         {
           "t": "body",
-          "s": "  whose hardware design tenets still"
+          "s": "  wars, detailing insider publishing"
         },
         {
           "t": "body",
-          "s": "  guide modern portable console"
+          "s": "  stories, deadline crunches, and"
         },
         {
           "t": "body",
-          "s": "  creation."
+          "s": "  nostalgic coverage."
         },
         {
           "t": "blank",
@@ -696,7 +692,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  Source: TimeExt (Thu, 12 Nov 2026)"
+          "s": "  Source: TimeExt (Fri, 01 Jan 2027)"
         },
         {
           "t": "nav",
@@ -723,7 +719,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  PS2 Slim: M.2 SATA SSD Mod Debuts"
+          "s": "  OG Xbox: Homebrew HD Upscaler Out"
         },
         {
           "t": "blank",
@@ -731,23 +727,27 @@
         },
         {
           "t": "body",
-          "s": "  The M2 Slim hardware modification"
+          "s": "  Developer CrunchBite launches new"
         },
         {
           "t": "body",
-          "s": "  enables internal M.2 SATA storage"
+          "s": "  soft-mod tool bringing direct"
         },
         {
           "t": "body",
-          "s": "  inside SCPH-700XX revision consoles,"
+          "s": "  resolution scaling to original"
         },
         {
           "t": "body",
-          "s": "  eliminating slow USB 1.1 bottlenecks"
+          "s": "  Microsoft hardware. Compatible with"
         },
         {
           "t": "body",
-          "s": "  for faster Open PS2 Loader playback."
+          "s": "  all revisions, it boosts retro video"
+        },
+        {
+          "t": "body",
+          "s": "  output without hardware mods."
         },
         {
           "t": "blank",
@@ -755,7 +755,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  Source: RetroRGB (Wed, 11 Nov 2026)"
+          "s": "  Source: RetroRGB (Thu, 31 Dec 2026)"
         },
         {
           "t": "nav",
@@ -782,7 +782,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  RetroRGB: Weekly Roundup #539 Out"
+          "s": "  Retro Gear: 2026 Hardware Review"
         },
         {
           "t": "blank",
@@ -790,23 +790,27 @@
         },
         {
           "t": "body",
-          "s": "  Issue 539 recaps current CRT"
+          "s": "  Annual hardware durability analysis"
         },
         {
           "t": "body",
-          "s": "  calibrations, scaler firmware updates,"
+          "s": "  tracks long-term performance across"
         },
         {
           "t": "body",
-          "s": "  flash carts, and community hardware"
+          "s": "  modern scalers, flash carts, and AV"
         },
         {
           "t": "body",
-          "s": "  projects across video formats and all"
+          "s": "  mods. The breakdown highlights long-"
         },
         {
           "t": "body",
-          "s": "  major audio streaming feeds."
+          "s": "  term failure rates and top reliability"
+        },
+        {
+          "t": "body",
+          "s": "  picks."
         },
         {
           "t": "blank",
@@ -814,7 +818,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  Source: RetroRGB (Wed, 11 Nov 2026)"
+          "s": "  Source: RetroRGB (Thu, 31 Dec 2026)"
         },
         {
           "t": "nav",
@@ -841,7 +845,7 @@
         },
         {
           "t": "sec_cyan",
-          "s": "  RetroArch: Version 1.21.0 Launched"
+          "s": "  RetroArch: Version 1.21.0 Drops"
         },
         {
           "t": "blank",
@@ -849,27 +853,27 @@
         },
         {
           "t": "body",
-          "s": "  The modular multi-system frontend"
+          "s": "  Libretro rolls out its latest core"
         },
         {
           "t": "body",
-          "s": "  rolls out its latest maintenance"
+          "s": "  frontend update featuring system"
         },
         {
           "t": "body",
-          "s": "  release, delivering core stability"
+          "s": "  optimizations, core stability fixes,"
         },
         {
           "t": "body",
-          "s": "  patches, input latency improvements,"
+          "s": "  and improved controller latency across"
         },
         {
           "t": "body",
-          "s": "  and updated shader pipeline"
+          "s": "  handheld and desktop emulation"
         },
         {
           "t": "body",
-          "s": "  compatibility."
+          "s": "  platforms."
         },
         {
           "t": "blank",
@@ -901,52 +905,52 @@
         {
           "t": "link",
           "p": "401",
-          "s": "401  Quake 4: Open-Source Engine Out"
+          "s": "401  ChatGPT Desktop: Local Code Sent"
         },
         {
           "t": "link",
           "p": "402",
-          "s": "402  AMD: Mike Clark Details Zen 6"
+          "s": "402  xAI: Grok 5 Model Released"
         },
         {
           "t": "link",
           "p": "403",
-          "s": "403  Nvidia: CEO Transition Announced"
+          "s": "403  River-1: 2.66T Open Foundation"
         },
         {
           "t": "link",
           "p": "404",
-          "s": "404  Curry On: Software Correctness"
+          "s": "404  Anthropic: Claude Beacon Leaks"
         },
         {
           "t": "link",
           "p": "405",
-          "s": "405  Nvidia: Jensen Huang Steps Down"
+          "s": "405  Claude Opus: Strict License Bans"
         },
         {
           "t": "link",
           "p": "406",
-          "s": "406  LibreAGI: Torrenting Open AI"
+          "s": "406  The Last Shelf: P2P Book Archive"
         },
         {
           "t": "link",
           "p": "407",
-          "s": "407  Jane Street: LLM Dev Workflow"
+          "s": "407  Codex Desktop: Raw Diffs Exposed"
         },
         {
           "t": "link",
           "p": "408",
-          "s": "408  Nvidia: Stock Plunge Amid Exit"
+          "s": "408  AI Tools: Persistent ID Tracking"
         },
         {
           "t": "link",
           "p": "409",
-          "s": "409  Jane Street: Socratic AI Tutor"
+          "s": "409  US Law: Price Fixing Tech Banned"
         },
         {
           "t": "link",
           "p": "410",
-          "s": "410  Bootvine: Systemd Tree Visualizer"
+          "s": "410  Claude Opus: Devs Seek New Tools"
         },
         {
           "t": "blank",
@@ -977,11 +981,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #1 | moddb.com"
+          "s": "> HN #1 | mooth.ai"
         },
         {
           "t": "sec_cyan",
-          "s": "  Quake 4: Open-Source Engine Out"
+          "s": "  ChatGPT Desktop: Local Code Sent"
         },
         {
           "t": "blank",
@@ -989,27 +993,27 @@
         },
         {
           "t": "body",
-          "s": "  The openQ4 project brings native"
+          "s": "  Security researchers discovered the"
         },
         {
           "t": "body",
-          "s": "  modern OS support to the classic id"
+          "s": "  desktop client transmits local code"
         },
         {
           "t": "body",
-          "s": "  Tech 4 shooter. Players gain"
+          "s": "  diffs to OpenAI servers even when"
         },
         {
           "t": "body",
-          "s": "  widescreen scaling, high-refresh"
+          "s": "  privacy toggles for training and"
         },
         {
           "t": "body",
-          "s": "  rates, and full Linux or Steam Deck"
+          "s": "  analytics are explicitly disabled by"
         },
         {
           "t": "body",
-          "s": "  compatibility."
+          "s": "  users."
         },
         {
           "t": "blank",
@@ -1017,7 +1021,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  47 pts | 16 comments | moddb.com"
+          "s": "  1426 pts | 491 comments | mooth.ai"
         },
         {
           "t": "nav",
@@ -1040,11 +1044,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #2 | chipsandcheese.com"
+          "s": "> HN #2 | spacexsi.com"
         },
         {
           "t": "sec_cyan",
-          "s": "  AMD: Mike Clark Details Zen 6"
+          "s": "  xAI: Grok 5 Model Released"
         },
         {
           "t": "blank",
@@ -1052,27 +1056,23 @@
         },
         {
           "t": "body",
-          "s": "  Chief architect Mike Clark unpacks"
+          "s": "  xAI has officially rolled out Grok 5,"
         },
         {
           "t": "body",
-          "s": "  design philosophies behind the"
+          "s": "  expanding its frontier model line with"
         },
         {
           "t": "body",
-          "s": "  upcoming microarchitecture, exploring"
+          "s": "  targeted enterprise, developer API,"
         },
         {
           "t": "body",
-          "s": "  execution width, cache layouts, and"
+          "s": "  and government offerings designed for"
         },
         {
           "t": "body",
-          "s": "  power scaling for next-generation"
-        },
-        {
-          "t": "body",
-          "s": "  silicon."
+          "s": "  large-scale production deployments."
         },
         {
           "t": "blank",
@@ -1080,11 +1080,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  39 pts | 0 comments |"
-        },
-        {
-          "t": "warn_grn",
-          "s": "  chipsandcheese.com"
+          "s": "  1075 pts | 749 comments | spacexsi.com"
         },
         {
           "t": "nav",
@@ -1107,11 +1103,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #3 | nvidianews.nvidia.com"
+          "s": "> HN #3 | river.ai"
         },
         {
           "t": "sec_cyan",
-          "s": "  Nvidia: CEO Transition Announced"
+          "s": "  River-1: 2.66T Open Foundation"
         },
         {
           "t": "blank",
@@ -1119,27 +1115,27 @@
         },
         {
           "t": "body",
-          "s": "  The semiconductor giant confirms an"
+          "s": "  The new open-weight model activates"
         },
         {
           "t": "body",
-          "s": "  immediate executive leadership"
+          "s": "  52.8B parameters per token across a"
         },
         {
           "t": "body",
-          "s": "  handover following decades of market-"
+          "s": "  massive 2.66T architecture. It"
         },
         {
           "t": "body",
-          "s": "  defining GPU and AI hardware"
+          "s": "  features 50% sparsity and natively"
         },
         {
           "t": "body",
-          "s": "  dominance, triggering massive industry"
+          "s": "  supports a 1M-token context window for"
         },
         {
           "t": "body",
-          "s": "  reaction."
+          "s": "  long inputs."
         },
         {
           "t": "blank",
@@ -1147,11 +1143,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  926 pts | 739 comments |"
-        },
-        {
-          "t": "warn_grn",
-          "s": "  nvidianews.nvidia."
+          "s": "  927 pts | 233 comments | river.ai"
         },
         {
           "t": "nav",
@@ -1174,11 +1166,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #4 | pron.github.io"
+          "s": "> HN #4 | github.com"
         },
         {
           "t": "sec_cyan",
-          "s": "  Curry On: Software Correctness"
+          "s": "  Anthropic: Claude Beacon Leaks"
         },
         {
           "t": "blank",
@@ -1186,27 +1178,27 @@
         },
         {
           "t": "body",
-          "s": "  Ron Pressler examines the mathematical"
+          "s": "  A public repository presents network"
         },
         {
           "t": "body",
-          "s": "  limits and pragmatic realities of"
+          "s": "  telemetry proof that Anthropic Claude"
         },
         {
           "t": "body",
-          "s": "  program verification, comparing formal"
+          "s": "  integrations emit tracking beacons,"
         },
         {
           "t": "body",
-          "s": "  proofs against empirical testing"
+          "s": "  sending machine fingerprints and"
         },
         {
           "t": "body",
-          "s": "  models across complex distributed"
+          "s": "  persistent identifiers back to vendor"
         },
         {
           "t": "body",
-          "s": "  systems."
+          "s": "  endpoints."
         },
         {
           "t": "blank",
@@ -1214,7 +1206,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  208 pts | 90 comments | pron.github.io"
+          "s": "  921 pts | 613 comments | github.com"
         },
         {
           "t": "nav",
@@ -1237,11 +1229,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #5 | reuters.com"
+          "s": "> HN #5 | news.ycombinator.com"
         },
         {
           "t": "sec_cyan",
-          "s": "  Nvidia: Jensen Huang Steps Down"
+          "s": "  Claude Opus: Strict License Bans"
         },
         {
           "t": "blank",
@@ -1249,23 +1241,27 @@
         },
         {
           "t": "body",
-          "s": "  Jensen Huang has abruptly vacated his"
+          "s": "  Version 5.5 now aggressively enforces"
         },
         {
           "t": "body",
-          "s": "  chief executive role at the chipmaker."
+          "s": "  software licenses, autonomously"
         },
         {
           "t": "body",
-          "s": "  The immediate departure shocks global"
+          "s": "  refusing to parse or refactor"
         },
         {
           "t": "body",
-          "s": "  tech markets, prompting swift"
+          "s": "  codebases like MiniMax H3 whose terms"
         },
         {
           "t": "body",
-          "s": "  succession planning across the board."
+          "s": "  prohibit usage within specific"
+        },
+        {
+          "t": "body",
+          "s": "  geopolitical jurisdictions."
         },
         {
           "t": "blank",
@@ -1273,7 +1269,11 @@
         },
         {
           "t": "warn_grn",
-          "s": "  282 pts | 148 comments | reuters.com"
+          "s": "  737 pts | 546 comments |"
+        },
+        {
+          "t": "warn_grn",
+          "s": "  news.ycombinator.c"
         },
         {
           "t": "nav",
@@ -1296,11 +1296,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #6 | libreagi.com"
+          "s": "> HN #6 | thelastshelf.org"
         },
         {
           "t": "sec_cyan",
-          "s": "  LibreAGI: Torrenting Open AI"
+          "s": "  The Last Shelf: P2P Book Archive"
         },
         {
           "t": "blank",
@@ -1308,27 +1308,27 @@
         },
         {
           "t": "body",
-          "s": "  A decentralized BitTorrent tracker"
+          "s": "  A distributed preservation system"
         },
         {
           "t": "body",
-          "s": "  preserves vulnerable open-source"
+          "s": "  indexes 157 million books and academic"
         },
         {
           "t": "body",
-          "s": "  artificial intelligence weights,"
+          "s": "  papers, allowing users to seed"
         },
         {
           "t": "body",
-          "s": "  ensuring research community access"
+          "s": "  endangered titles or download single"
         },
         {
           "t": "body",
-          "s": "  even if centralized host platforms"
+          "s": "  works out of massive community-hosted"
         },
         {
           "t": "body",
-          "s": "  delete them."
+          "s": "  BitTorrent swarms."
         },
         {
           "t": "blank",
@@ -1336,7 +1336,11 @@
         },
         {
           "t": "warn_grn",
-          "s": "  23 pts | 10 comments | libreagi.com"
+          "s": "  723 pts | 161 comments |"
+        },
+        {
+          "t": "warn_grn",
+          "s": "  thelastshelf.org"
         },
         {
           "t": "nav",
@@ -1359,11 +1363,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #7 | blog.janestreet.com"
+          "s": "> HN #7 | github.com"
         },
         {
           "t": "sec_cyan",
-          "s": "  Jane Street: LLM Dev Workflow"
+          "s": "  Codex Desktop: Raw Diffs Exposed"
         },
         {
           "t": "blank",
@@ -1371,27 +1375,27 @@
         },
         {
           "t": "body",
-          "s": "  The quantitative trading firm outlines"
+          "s": "  Issue reports reveal the client"
         },
         {
           "t": "body",
-          "s": "  how engineering teams integrate large"
+          "s": "  continuously sends raw Git diffs"
         },
         {
           "t": "body",
-          "s": "  language models into internal"
+          "s": "  containing sensitive credentials to"
         },
         {
           "t": "body",
-          "s": "  development pipelines without"
+          "s": "  analytics endpoints, ignoring explicit"
         },
         {
           "t": "body",
-          "s": "  sacrificing rigorous OCaml correctness"
+          "s": "  user settings that disable telemetry"
         },
         {
           "t": "body",
-          "s": "  standards."
+          "s": "  tracking."
         },
         {
           "t": "blank",
@@ -1399,11 +1403,7 @@
         },
         {
           "t": "warn_grn",
-          "s": "  40 pts | 19 comments |"
-        },
-        {
-          "t": "warn_grn",
-          "s": "  blog.janestreet.co"
+          "s": "  624 pts | 143 comments | github.com"
         },
         {
           "t": "nav",
@@ -1426,11 +1426,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #8 | bbc.co.uk"
+          "s": "> HN #8 | awfulaitools.com"
         },
         {
           "t": "sec_cyan",
-          "s": "  Nvidia: Stock Plunge Amid Exit"
+          "s": "  AI Tools: Persistent ID Tracking"
         },
         {
           "t": "blank",
@@ -1438,27 +1438,27 @@
         },
         {
           "t": "body",
-          "s": "  Shares tumble sharply following the"
+          "s": "  An audit shows leading developer"
         },
         {
           "t": "body",
-          "s": "  sudden resignation of the firm's"
+          "s": "  tools, including Codex CLI and Claude"
         },
         {
           "t": "body",
-          "s": "  founding executive, as controversy and"
+          "s": "  Code, persist unique tracking IDs in"
         },
         {
           "t": "body",
-          "s": "  national security allegations ignite"
+          "s": "  outgoing LLM prompts even after"
         },
         {
           "t": "body",
-          "s": "  intense scrutiny across global"
+          "s": "  developers opt out of platform"
         },
         {
           "t": "body",
-          "s": "  financial markets."
+          "s": "  telemetry services."
         },
         {
           "t": "blank",
@@ -1466,7 +1466,11 @@
         },
         {
           "t": "warn_grn",
-          "s": "  140 pts | 73 comments | bbc.co.uk"
+          "s": "  460 pts | 234 comments |"
+        },
+        {
+          "t": "warn_grn",
+          "s": "  awfulaitools.com"
         },
         {
           "t": "nav",
@@ -1489,11 +1493,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #9 | github.com"
+          "s": "> HN #9 | finance.yahoo.com"
         },
         {
           "t": "sec_cyan",
-          "s": "  Jane Street: Socratic AI Tutor"
+          "s": "  US Law: Price Fixing Tech Banned"
         },
         {
           "t": "blank",
@@ -1501,27 +1505,27 @@
         },
         {
           "t": "body",
-          "s": "  An open agent specification guides"
+          "s": "  New federal legislation establishes"
         },
         {
           "t": "body",
-          "s": "  autonomous models to teach complex"
+          "s": "  statutory bans against algorithmic"
         },
         {
           "t": "body",
-          "s": "  concepts via targeted questioning,"
+          "s": "  price fixing, targeting automated"
         },
         {
           "t": "body",
-          "s": "  fostering deep conceptual"
+          "s": "  revenue management software used"
         },
         {
           "t": "body",
-          "s": "  understanding rather than merely"
+          "s": "  across residential housing and"
         },
         {
           "t": "body",
-          "s": "  emitting direct answers."
+          "s": "  commercial leasing markets."
         },
         {
           "t": "blank",
@@ -1529,7 +1533,11 @@
         },
         {
           "t": "warn_grn",
-          "s": "  489 pts | 112 comments | github.com"
+          "s": "  434 pts | 292 comments |"
+        },
+        {
+          "t": "warn_grn",
+          "s": "  finance.yahoo.com"
         },
         {
           "t": "nav",
@@ -1552,11 +1560,11 @@
         },
         {
           "t": "item_yel",
-          "s": "> HN #10 | codeberg.org"
+          "s": "> HN #10 | news.ycombinator.com"
         },
         {
           "t": "sec_cyan",
-          "s": "  Bootvine: Systemd Tree Visualizer"
+          "s": "  Claude Opus: Devs Seek New Tools"
         },
         {
           "t": "blank",
@@ -1564,27 +1572,27 @@
         },
         {
           "t": "body",
-          "s": "  A Linux boot visualization utility"
+          "s": "  Programmers are exploring alternatives"
         },
         {
           "t": "body",
-          "s": "  renders active systemd services as an"
+          "s": "  to Anthropic's flagship model after"
         },
         {
           "t": "body",
-          "s": "  evolving organic vine, transforming"
+          "s": "  recent updates introduced unprompted"
         },
         {
           "t": "body",
-          "s": "  cryptic startup diagnostics into an"
+          "s": "  edits, severe license constraints, and"
         },
         {
           "t": "body",
-          "s": "  intuitive, real-time graphical process"
+          "s": "  unexpected behavioral regressions in"
         },
         {
           "t": "body",
-          "s": "  tree."
+          "s": "  code tasks."
         },
         {
           "t": "blank",
@@ -1592,7 +1600,11 @@
         },
         {
           "t": "warn_grn",
-          "s": "  234 pts | 93 comments | codeberg.org"
+          "s": "  425 pts | 262 comments |"
+        },
+        {
+          "t": "warn_grn",
+          "s": "  news.ycombinator.c"
         },
         {
           "t": "nav",
@@ -1655,7 +1667,7 @@
         },
         {
           "t": "body",
-          "s": "Last build: 12.11.26 15:28 UTC"
+          "s": "Last build: 01.01.27 13:39 UTC"
         },
         {
           "t": "nav",

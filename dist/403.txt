@@ -1,19 +1,18 @@
-P403  NERD-TEXT 403   12.11.26 15:28 UTC
+P403  NERD-TEXT 403   01.01.27 13:39 UTC
 ========================================
   HACKER NEWS (3/10)                    
 ========================================
-> HN #3 | nvidianews.nvidia.com         
-  Nvidia: CEO Transition Announced      
+> HN #3 | river.ai                      
+  River-1: 2.66T Open Foundation        
                                         
-  The semiconductor giant confirms an   
-  immediate executive leadership        
-  handover following decades of market- 
-  defining GPU and AI hardware          
-  dominance, triggering massive industry
-  reaction.                             
+  The new open-weight model activates   
+  52.8B parameters per token across a   
+  massive 2.66T architecture. It        
+  features 50% sparsity and natively    
+  supports a 1M-token context window for
+  long inputs.                          
                                         
-  926 pts | 739 comments |              
-  nvidianews.nvidia.                    
+  927 pts | 233 comments | river.ai     
 [100] Index  [402] Prev  [404] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

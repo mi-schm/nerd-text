@@ -1,19 +1,19 @@
-P201  NERD-TEXT 201   12.11.26 15:28 UTC
+P201  NERD-TEXT 201   01.01.27 13:39 UTC
 ========================================
 SECURITY ADVISORY (1/5)                 
 ========================================
-> CVE-2026-124194                       
-  Outlook: Network Spoofing Flaw        
+> CVE-2026-160777                       
+  HaloPSA: Critical Auth Bypass         
                                         
-  CISA added a zero-interaction flaw to 
-  its Known Exploited Vulnerabilities   
-  catalog. Remote unauthenticated       
-  attackers can spoof network actions to
-  compromise target systems without user
-  prompts.                              
+  Flaw in the /api/Tickets endpoint lets
+  unauthenticated attackers access      
+  trusted import channels remotely. CISA
+  added the bug to its KEV catalog,     
+  mandating remediation to prevent      
+  tenant compromise.                    
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-31 | Due:   
+  2027-01-03                            
 [100] Index  [200] Prev  [202] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

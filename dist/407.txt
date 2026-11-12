@@ -1,19 +1,18 @@
-P407  NERD-TEXT 407   12.11.26 15:28 UTC
+P407  NERD-TEXT 407   01.01.27 13:39 UTC
 ========================================
   HACKER NEWS (7/10)                    
 ========================================
-> HN #7 | blog.janestreet.com           
-  Jane Street: LLM Dev Workflow         
+> HN #7 | github.com                    
+  Codex Desktop: Raw Diffs Exposed      
                                         
-  The quantitative trading firm outlines
-  how engineering teams integrate large 
-  language models into internal         
-  development pipelines without         
-  sacrificing rigorous OCaml correctness
-  standards.                            
+  Issue reports reveal the client       
+  continuously sends raw Git diffs      
+  containing sensitive credentials to   
+  analytics endpoints, ignoring explicit
+  user settings that disable telemetry  
+  tracking.                             
                                         
-  40 pts | 19 comments |                
-  blog.janestreet.co                    
+  624 pts | 143 comments | github.com   
 [100] Index  [406] Prev  [408] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

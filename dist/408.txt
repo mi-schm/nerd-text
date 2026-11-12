@@ -1,18 +1,19 @@
-P408  NERD-TEXT 408   12.11.26 15:28 UTC
+P408  NERD-TEXT 408   01.01.27 13:39 UTC
 ========================================
   HACKER NEWS (8/10)                    
 ========================================
-> HN #8 | bbc.co.uk                     
-  Nvidia: Stock Plunge Amid Exit        
+> HN #8 | awfulaitools.com              
+  AI Tools: Persistent ID Tracking      
                                         
-  Shares tumble sharply following the   
-  sudden resignation of the firm's      
-  founding executive, as controversy and
-  national security allegations ignite  
-  intense scrutiny across global        
-  financial markets.                    
+  An audit shows leading developer      
+  tools, including Codex CLI and Claude 
+  Code, persist unique tracking IDs in  
+  outgoing LLM prompts even after       
+  developers opt out of platform        
+  telemetry services.                   
                                         
-  140 pts | 73 comments | bbc.co.uk     
+  460 pts | 234 comments |              
+  awfulaitools.com                      
 [100] Index  [407] Prev  [409] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

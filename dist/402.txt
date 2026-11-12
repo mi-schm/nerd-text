@@ -1,19 +1,17 @@
-P402  NERD-TEXT 402   12.11.26 15:28 UTC
+P402  NERD-TEXT 402   01.01.27 13:39 UTC
 ========================================
   HACKER NEWS (2/10)                    
 ========================================
-> HN #2 | chipsandcheese.com            
-  AMD: Mike Clark Details Zen 6         
+> HN #2 | spacexsi.com                  
+  xAI: Grok 5 Model Released            
                                         
-  Chief architect Mike Clark unpacks    
-  design philosophies behind the        
-  upcoming microarchitecture, exploring 
-  execution width, cache layouts, and   
-  power scaling for next-generation     
-  silicon.                              
+  xAI has officially rolled out Grok 5, 
+  expanding its frontier model line with
+  targeted enterprise, developer API,   
+  and government offerings designed for 
+  large-scale production deployments.   
                                         
-  39 pts | 0 comments |                 
-  chipsandcheese.com                    
+  1075 pts | 749 comments | spacexsi.com
 [100] Index  [401] Prev  [403] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

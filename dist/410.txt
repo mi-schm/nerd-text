@@ -1,18 +1,19 @@
-P410  NERD-TEXT 410   12.11.26 15:28 UTC
+P410  NERD-TEXT 410   01.01.27 13:39 UTC
 ========================================
   HACKER NEWS (10/10)                   
 ========================================
-> HN #10 | codeberg.org                 
-  Bootvine: Systemd Tree Visualizer     
+> HN #10 | news.ycombinator.com         
+  Claude Opus: Devs Seek New Tools      
                                         
-  A Linux boot visualization utility    
-  renders active systemd services as an 
-  evolving organic vine, transforming   
-  cryptic startup diagnostics into an   
-  intuitive, real-time graphical process
-  tree.                                 
+  Programmers are exploring alternatives
+  to Anthropic's flagship model after   
+  recent updates introduced unprompted  
+  edits, severe license constraints, and
+  unexpected behavioral regressions in  
+  code tasks.                           
                                         
-  234 pts | 93 comments | codeberg.org  
+  425 pts | 262 comments |              
+  news.ycombinator.c                    
 [100] Index  [409] Prev  [999] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

@@ -1,17 +1,19 @@
-P405  NERD-TEXT 405   12.11.26 15:28 UTC
+P405  NERD-TEXT 405   01.01.27 13:39 UTC
 ========================================
   HACKER NEWS (5/10)                    
 ========================================
-> HN #5 | reuters.com                   
-  Nvidia: Jensen Huang Steps Down       
+> HN #5 | news.ycombinator.com          
+  Claude Opus: Strict License Bans      
                                         
-  Jensen Huang has abruptly vacated his 
-  chief executive role at the chipmaker.
-  The immediate departure shocks global 
-  tech markets, prompting swift         
-  succession planning across the board. 
+  Version 5.5 now aggressively enforces 
+  software licenses, autonomously       
+  refusing to parse or refactor         
+  codebases like MiniMax H3 whose terms 
+  prohibit usage within specific        
+  geopolitical jurisdictions.           
                                         
-  282 pts | 148 comments | reuters.com  
+  737 pts | 546 comments |              
+  news.ycombinator.c                    
 [100] Index  [404] Prev  [406] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

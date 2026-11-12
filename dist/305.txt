@@ -1,16 +1,16 @@
-P305  NERD-TEXT 305   12.11.26 15:28 UTC
+P305  NERD-TEXT 305   01.01.27 13:39 UTC
 ========================================
 RETRO LOG (5/5)                         
 ========================================
 > LIBRETRO                              
-  RetroArch: Version 1.21.0 Launched    
+  RetroArch: Version 1.21.0 Drops       
                                         
-  The modular multi-system frontend     
-  rolls out its latest maintenance      
-  release, delivering core stability    
-  patches, input latency improvements,  
-  and updated shader pipeline           
-  compatibility.                        
+  Libretro rolls out its latest core    
+  frontend update featuring system      
+  optimizations, core stability fixes,  
+  and improved controller latency across
+  handheld and desktop emulation        
+  platforms.                            
                                         
   Source: Libretro (Tue, 29 Apr 2025)   
 [100] Index  [304] Prev  [400] Next     

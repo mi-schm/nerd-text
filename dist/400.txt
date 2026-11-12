@@ -1,17 +1,17 @@
-P400  NERD-TEXT 400   12.11.26 15:28 UTC
+P400  NERD-TEXT 400   01.01.27 13:39 UTC
 ========================================
   TOP 10 HACKER NEWS // FRONT PAGE      
 ========================================
-401  Quake 4: Open-Source Engine Out    
-402  AMD: Mike Clark Details Zen 6      
-403  Nvidia: CEO Transition Announced   
-404  Curry On: Software Correctness     
-405  Nvidia: Jensen Huang Steps Down    
-406  LibreAGI: Torrenting Open AI       
-407  Jane Street: LLM Dev Workflow      
-408  Nvidia: Stock Plunge Amid Exit     
-409  Jane Street: Socratic AI Tutor     
-410  Bootvine: Systemd Tree Visualizer  
+401  ChatGPT Desktop: Local Code Sent   
+402  xAI: Grok 5 Model Released         
+403  River-1: 2.66T Open Foundation     
+404  Anthropic: Claude Beacon Leaks     
+405  Claude Opus: Strict License Bans   
+406  The Last Shelf: P2P Book Archive   
+407  Codex Desktop: Raw Diffs Exposed   
+408  AI Tools: Persistent ID Tracking   
+409  US Law: Price Fixing Tech Banned   
+410  Claude Opus: Devs Seek New Tools   
                                         
 ----------------------------------------
 [100] Index      [401] Story 1     [999]

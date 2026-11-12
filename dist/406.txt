@@ -1,18 +1,19 @@
-P406  NERD-TEXT 406   12.11.26 15:28 UTC
+P406  NERD-TEXT 406   01.01.27 13:39 UTC
 ========================================
   HACKER NEWS (6/10)                    
 ========================================
-> HN #6 | libreagi.com                  
-  LibreAGI: Torrenting Open AI          
+> HN #6 | thelastshelf.org              
+  The Last Shelf: P2P Book Archive      
                                         
-  A decentralized BitTorrent tracker    
-  preserves vulnerable open-source      
-  artificial intelligence weights,      
-  ensuring research community access    
-  even if centralized host platforms    
-  delete them.                          
+  A distributed preservation system     
+  indexes 157 million books and academic
+  papers, allowing users to seed        
+  endangered titles or download single  
+  works out of massive community-hosted 
+  BitTorrent swarms.                    
                                         
-  23 pts | 10 comments | libreagi.com   
+  723 pts | 161 comments |              
+  thelastshelf.org                      
 [100] Index  [405] Prev  [407] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne
