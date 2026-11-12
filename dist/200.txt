@@ -1,22 +1,22 @@
-P200  NERD-TEXT 200   12.11.26 15:28 UTC
+P200  NERD-TEXT 200   11.12.26 21:57 UTC
 ========================================
 CISA KEV & LINUX SECURITY (DSA/USN)     
 ========================================
-201  Outlook: Network Spoofing Flaw     
-     CISA added a zero-interaction flaw 
-     to its Known Exploited...          
-202  Webtop: Media Transcoder Flaw      
-     A resource transfer vulnerability  
-     enables authenticated users to...  
-203  BroadWorks: XXE Data Leak Bug      
-     An unauthenticated remote XXE flaw 
-     exposes sensitive server...        
-204  Debian: Apache2 Security Update    
-     Debian issued DSA 6620-1 to resolve
-     multiple security...               
-205  Ubuntu: Yodl Buffer Over-Read      
-     Canonical patched a buffer over-   
-     read vulnerability in Yodl...      
+201  Vite: Code Injection Flaw in KEV   
+     Unauthenticated remote attackers   
+     can inject arbitrary code via...   
+202  TeamCity: Build Agent Auth Bypass  
+     On-premises setups allow           
+     unauthenticated attackers to...    
+203  Fortinet: Admin Command Execution  
+     FortiManager and FortiAnalyzer     
+     appliances have broken...          
+204  Debian: libheif Security Update    
+     Debian patched libheif to fix      
+     parsing vulnerabilities...         
+205  Ubuntu: GCC libstdc++ Memory Fix   
+     Canonical released urgent updates  
+     for GCC across supported...        
 [100] Index      [201] Details     [300]
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

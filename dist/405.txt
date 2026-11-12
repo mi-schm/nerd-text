@@ -1,17 +1,18 @@
-P405  NERD-TEXT 405   12.11.26 15:28 UTC
+P405  NERD-TEXT 405   11.12.26 21:57 UTC
 ========================================
   HACKER NEWS (5/10)                    
 ========================================
-> HN #5 | reuters.com                   
-  Nvidia: Jensen Huang Steps Down       
+> HN #5 | openai.com                    
+  OpenAI: GPT-6.3 Astra Released        
                                         
-  Jensen Huang has abruptly vacated his 
-  chief executive role at the chipmaker.
-  The immediate departure shocks global 
-  tech markets, prompting swift         
-  succession planning across the board. 
+  OpenAI unveils its latest flagship    
+  frontier model architecture, touting  
+  enhanced multi-step autonomous        
+  reasoning, reduced hallucinations, and
+  streamlined real-time multimodal      
+  interaction pipelines.                
                                         
-  282 pts | 148 comments | reuters.com  
+  757 pts | 420 comments | openai.com   
 [100] Index  [404] Prev  [406] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

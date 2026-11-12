@@ -1,18 +1,18 @@
-P302  NERD-TEXT 302   12.11.26 15:28 UTC
+P302  NERD-TEXT 302   11.12.26 21:57 UTC
 ========================================
 RETRO LOG (2/5)                         
 ========================================
 > TIMEEXT                               
-  Gunpei Yokoi: Legacy Reassessed       
+  Dead Rising: Frank West Returns       
                                         
-  Colleagues revisit the lateral        
-  thinking philosophy of the late Game  
-  Boy inventor and Game & Watch pioneer,
-  whose hardware design tenets still    
-  guide modern portable console         
-  creation.                             
+  Capcom revealed a new project         
+  featuring iconic photojournalist Frank
+  West at The Game Awards, reviving the 
+  classic zombie-slaying franchise with 
+  modern engine upgrades and camera     
+  combat.                               
                                         
-  Source: TimeExt (Thu, 12 Nov 2026)    
+  Source: TimeExt (Fri, 11 Dec 2026)    
 [100] Index  [301] Prev  [303] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

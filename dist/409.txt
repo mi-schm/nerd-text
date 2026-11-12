@@ -1,18 +1,18 @@
-P409  NERD-TEXT 409   12.11.26 15:28 UTC
+P409  NERD-TEXT 409   11.12.26 21:57 UTC
 ========================================
   HACKER NEWS (9/10)                    
 ========================================
-> HN #9 | github.com                    
-  Jane Street: Socratic AI Tutor        
+> HN #9 | matduggan.com                 
+  Tech Debt: Microsoft Lock-In Woes     
                                         
-  An open agent specification guides    
-  autonomous models to teach complex    
-  concepts via targeted questioning,    
-  fostering deep conceptual             
-  understanding rather than merely      
-  emitting direct answers.              
+  An analysis details how pervasive     
+  architectural reliance on Microsoft   
+  services leaves enterprises vulnerable
+  to recurring outages, forced product  
+  transitions, and predatory licensing  
+  revamps.                              
                                         
-  489 pts | 112 comments | github.com   
+  388 pts | 155 comments | matduggan.com
 [100] Index  [408] Prev  [410] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

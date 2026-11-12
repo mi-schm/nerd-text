@@ -1,19 +1,19 @@
-P202  NERD-TEXT 202   12.11.26 15:28 UTC
+P202  NERD-TEXT 202   11.12.26 21:57 UTC
 ========================================
 SECURITY ADVISORY (2/5)                 
 ========================================
-> CVE-2026-111793                       
-  Webtop: Media Transcoder Flaw         
+> CVE-2026-136858                       
+  TeamCity: Build Agent Auth Bypass     
                                         
-  A resource transfer vulnerability     
-  enables authenticated users to convert
-  unauthorized documents and breach     
-  boundaries. CISA flags active         
-  exploitation, ordering federal patches
-  within two weeks.                     
+  On-premises setups allow              
+  unauthenticated attackers to          
+  impersonate build agents and seize    
+  pipelines via user-controlled keys.   
+  Active abuse prompted an urgent       
+  addition to CISA's catalog.           
                                         
-  CISA KEV | Added: 2026-11-10 | Due:   
-  2026-11-24                            
+  CISA KEV | Added: 2026-12-10 | Due:   
+  2026-12-13                            
 [100] Index  [201] Prev  [203] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

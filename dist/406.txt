@@ -1,18 +1,19 @@
-P406  NERD-TEXT 406   12.11.26 15:28 UTC
+P406  NERD-TEXT 406   11.12.26 21:57 UTC
 ========================================
   HACKER NEWS (6/10)                    
 ========================================
-> HN #6 | libreagi.com                  
-  LibreAGI: Torrenting Open AI          
+> HN #6 | blog.cryptographyenginee      
+  Cryptography: STOP CSAM Opposed       
                                         
-  A decentralized BitTorrent tracker    
-  preserves vulnerable open-source      
-  artificial intelligence weights,      
-  ensuring research community access    
-  even if centralized host platforms    
-  delete them.                          
+  Security researchers rally against    
+  proposed legislation that would       
+  undermine end-to-end encryption by    
+  mandating client-side scanning,       
+  warning it establishes systemic       
+  backdoors across all platforms.       
                                         
-  23 pts | 10 comments | libreagi.com   
+  704 pts | 226 comments |              
+  blog.cryptographye                    
 [100] Index  [405] Prev  [407] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

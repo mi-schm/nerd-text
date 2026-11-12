@@ -1,18 +1,19 @@
-P408  NERD-TEXT 408   12.11.26 15:28 UTC
+P408  NERD-TEXT 408   11.12.26 21:57 UTC
 ========================================
   HACKER NEWS (8/10)                    
 ========================================
-> HN #8 | bbc.co.uk                     
-  Nvidia: Stock Plunge Amid Exit        
+> HN #8 | eaton-works.com               
+  Security: Global Border Flaws         
                                         
-  Shares tumble sharply following the   
-  sudden resignation of the firm's      
-  founding executive, as controversy and
-  national security allegations ignite  
-  intense scrutiny across global        
-  financial markets.                    
+  Vulnerabilities discovered in         
+  international passport and visa       
+  management infrastructures could grant
+  attackers god-mode access, allowing   
+  arbitrary record tampering and        
+  unauthorized border entry.            
                                         
-  140 pts | 73 comments | bbc.co.uk     
+  430 pts | 156 comments | eaton-       
+  works.com                             
 [100] Index  [407] Prev  [409] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

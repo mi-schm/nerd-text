@@ -1,18 +1,18 @@
-P204  NERD-TEXT 204   12.11.26 15:28 UTC
+P204  NERD-TEXT 204   11.12.26 21:57 UTC
 ========================================
 SECURITY ADVISORY (4/5)                 
 ========================================
 > DEBIAN DSA                            
-  Debian: Apache2 Security Update       
+  Debian: libheif Security Update       
                                         
-  Debian issued DSA 6620-1 to resolve   
-  multiple security vulnerabilities     
-  within the Apache2 HTTP server suite. 
-  Administrators are urged to upgrade   
-  packages immediately to protect       
-  production servers.                   
+  Debian patched libheif to fix parsing 
+  vulnerabilities. Specially crafted    
+  HEIC and AVIF images could trigger    
+  memory corruption, causing application
+  crashes or potential remote code      
+  execution.                            
                                         
-  Source: Debian DSA (2026-11-12)       
+  Source: Debian DSA (2026-12-11)       
 [100] Index  [203] Prev  [205] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

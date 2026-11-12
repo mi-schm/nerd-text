@@ -1,18 +1,19 @@
-P410  NERD-TEXT 410   12.11.26 15:28 UTC
+P410  NERD-TEXT 410   11.12.26 21:57 UTC
 ========================================
   HACKER NEWS (10/10)                   
 ========================================
-> HN #10 | codeberg.org                 
-  Bootvine: Systemd Tree Visualizer     
+> HN #10 | statewatch.org               
+  Surveillance: Police Data Scraping    
                                         
-  A Linux boot visualization utility    
-  renders active systemd services as an 
-  evolving organic vine, transforming   
-  cryptic startup diagnostics into an   
-  intuitive, real-time graphical process
-  tree.                                 
+  Investigative reports reveal UK law   
+  enforcement deployed specialized      
+  Israeli forensic extraction tools     
+  against political activists,          
+  triggering severe legal concerns over 
+  warrantless phone snooping.           
                                         
-  234 pts | 93 comments | codeberg.org  
+  358 pts | 236 comments |              
+  statewatch.org                        
 [100] Index  [409] Prev  [999] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

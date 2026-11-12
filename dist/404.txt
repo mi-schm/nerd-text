@@ -1,18 +1,18 @@
-P404  NERD-TEXT 404   12.11.26 15:28 UTC
+P404  NERD-TEXT 404   11.12.26 21:57 UTC
 ========================================
   HACKER NEWS (4/10)                    
 ========================================
-> HN #4 | pron.github.io                
-  Curry On: Software Correctness        
+> HN #4 | openface.co                   
+  OpenFace: Distributed AI Archive      
                                         
-  Ron Pressler examines the mathematical
-  limits and pragmatic realities of     
-  program verification, comparing formal
-  proofs against empirical testing      
-  models across complex distributed     
-  systems.                              
+  The MIT-licensed platform preserves   
+  models and datasets via BitTorrent v2 
+  swarms, HTTP WebSeeds, and drop-in    
+  Hugging Face endpoint mirrors to      
+  ensure resilient, censorship-free     
+  distributed hosting.                  
                                         
-  208 pts | 90 comments | pron.github.io
+  788 pts | 159 comments | openface.co  
 [100] Index  [403] Prev  [405] Next     
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

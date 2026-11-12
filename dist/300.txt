@@ -1,22 +1,22 @@
-P300  NERD-TEXT 300   12.11.26 15:28 UTC
+P300  NERD-TEXT 300   11.12.26 21:57 UTC
 ========================================
 RETRO GAMING, HANDHELDS & ROMHACKS      
 ========================================
-301  id Software: Ex-Devs Form Studio   
-     Veteran developers laid off by     
-     Microsoft have banded together...  
-302  Gunpei Yokoi: Legacy Reassessed    
-     Colleagues revisit the lateral     
-     thinking philosophy of the late... 
-303  PS2 Slim: M.2 SATA SSD Mod Debuts  
-     The M2 Slim hardware modification  
-     enables internal M.2 SATA...       
-304  RetroRGB: Weekly Roundup #539 Out  
-     Issue 539 recaps current CRT       
-     calibrations, scaler firmware...   
-305  RetroArch: Version 1.21.0 Launched 
-     The modular multi-system frontend  
-     rolls out its latest maintenance...
+301  Dreamcast: BitLink Adapter Tested  
+     8BitMods launches the BitLink      
+     adapter for Sega Dreamcast...      
+302  Dead Rising: Frank West Returns    
+     Capcom revealed a new project      
+     featuring iconic photojournalist...
+303  RetroTink 4K: Pocket DAC Firmware  
+     Mike Chi rolled out fresh firmware 
+     for the RetroTink 4K and 4KCE...   
+304  NES Video: Laser Bear Mod Mounts   
+     Laser Bear Industries expands      
+     Famicom and NES modding...         
+305  Emulation: RetroArch 1.21.0 Drops  
+     The Libretro team has released     
+     version 1.21.0 of its...           
 [100] Index      [301] Details     [400]
 ----------------------------------------
 AD: Your 40-char link -> ads@nerdtext.ne

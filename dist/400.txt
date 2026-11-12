@@ -1,17 +1,17 @@
-P400  NERD-TEXT 400   12.11.26 15:28 UTC
+P400  NERD-TEXT 400   11.12.26 21:57 UTC
 ========================================
   TOP 10 HACKER NEWS // FRONT PAGE      
 ========================================
-401  Quake 4: Open-Source Engine Out    
-402  AMD: Mike Clark Details Zen 6      
-403  Nvidia: CEO Transition Announced   
-404  Curry On: Software Correctness     
-405  Nvidia: Jensen Huang Steps Down    
-406  LibreAGI: Torrenting Open AI       
-407  Jane Street: LLM Dev Workflow      
-408  Nvidia: Stock Plunge Amid Exit     
-409  Jane Street: Socratic AI Tutor     
-410  Bootvine: Systemd Tree Visualizer  
+401  TRACE Act: Threat to Open Models   
+402  Culture: Open Source AI Panic      
+403  Open AI: Ban Rumors Spark Alarm    
+404  OpenFace: Distributed AI Archive   
+405  OpenAI: GPT-6.3 Astra Released     
+406  Cryptography: STOP CSAM Opposed    
+407  Anthropic: Model Hides Reasoning   
+408  Security: Global Border Flaws      
+409  Tech Debt: Microsoft Lock-In Woes  
+410  Surveillance: Police Data Scraping 
                                         
 ----------------------------------------
 [100] Index      [401] Story 1     [999]
